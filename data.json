@@ -103,5 +103,12 @@
     "amr": 14,
     "label": "LLM multi-source score #14",
     "reasoning": "No source announces a result: gnews-amran/abc/angle remain procedural (convening, 'final pitch', 'spare tyre' framing), and Antara's live page still shows the plenary running with both candidates' speeches posted minutes ago. The only mechanism news (gnews-vote) is contested — Gerindra pushes consensus, PKS expects voting, PDI-P says consensus only after two failed ballots — which is mildly pro-Sugiono since the Gerindra-chaired MPR and Prabowo's nomination favour the presidential protégé, offset by Amran's non-party/agrarian appeal. Score nudged 85→86 rather than jumping, as consensus and first-ballot outcomes are still open."
+  },
+  {
+    "t": "2026-12-11T14:11:35+07:00",
+    "sug": 86,
+    "amr": 14,
+    "label": "LLM multi-source score #15",
+    "reasoning": "No source announces a result: gnews-main/sug/amran/angle remain procedural (Prabowo 'seeks coalition consensus', Sugiono 'seen as front runner', Amran's economic-vision speech, 'final pitch'), and Antara's live page still shows the plenary suspended and resuming at 14.00 WIB with both candidates speaking. Gerindra's formal endorsement plus the Gerindra push for consensus-over-voting keeps Sugiono as the clear front-runner, while the 'spare tyre'/non-party framing and PKS's voting prediction cap him slightly below 90. Score held at 86/14 vs the prior 86/14; final flag stays false until a result headline appears."
   }
 ]
