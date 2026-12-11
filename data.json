@@ -124,5 +124,12 @@
     "amr": 15,
     "label": "LLM multi-source score #17",
     "reasoning": "No source announces a result: gnews-main/sug/amran/angle stay procedural (Prabowo 'seeks coalition consensus', Sugiono 'front runner' but officially neutral, Amran's economic-vision and agricultural-transformation speeches), and gnews-vote still shows the mechanism unresolved (Gerindra favouring consensus, PKS predicting a vote). Antara's live English feed is the only fresh signal and merely confirms both candidates' plenary pitches minutes old, so the score holds at the prior 85/15 level; Gerindra's bloc plus Prabowo's implicit endorsement keeps Sugiono clear favourite, with residual Amran upside if consensus fails and a ballot forces cross-bloc bargaining. Final flag stays off until an outlet reports the declared winner."
+  },
+  {
+    "t": "2026-12-11T14:43:28+07:00",
+    "sug": 86,
+    "amr": 14,
+    "label": "LLM multi-source score #18",
+    "reasoning": "Still no source announces a winner: gnews-main/sug/amran remain procedural (Prabowo 'seeks coalition consensus', Sugiono 'seen as front runner' while officially neutral, Amran's economic-vision and agricultural-transformation pitches) and gnews-vote only frames mechanism (Gerindra favouring consensus, PKS predicting a vote). Antara's English feed still shows both candidates' plenary speeches minutes old, and the angle set stays background on Gibran's resignation, so nothing decisive moves. I hold at 86/14, leaning marginally to Sugiono on Gerindra's unified bloc plus front-runner framing, with the residual risk being a consensus breakdown forcing a ballot where non-party Amran could draw cross-bench support."
   }
 ]
