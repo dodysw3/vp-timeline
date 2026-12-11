@@ -68,5 +68,12 @@
     "amr": 21,
     "label": "LLM multi-source score #9",
     "reasoning": "Antara's live homepage confirms the plenary is still in progress and undecided — 'Sidang Paripurna MPR diskor dan dimulai lagi pukul 14.00 WIB', 'MPR setujui empat alternatif cara pemilihan wakil presiden', Gerindra's Dasco meeting 'jelang pemilihan wapres', and 9,564 personnel on standby — so no result has been announced and the FINAL flag stays off. The one genuinely new signal is Kompas' 'PAN Shifts Support to Amran Sulaiman as Vice President, Following Prabowo's Direction', which breaks part of the Gerindra+NasDem+PKB+PAN+PKS=324 arithmetic that had underpinned the 84-88% band and implies Prabowo is hedging rather than fully delivering Sugiono. Jakarta Post/The Star's 'Amran gains favour as Sugiono courts coalition support' corroborates that Amran is picking up cross-bloc interest, trimming Sugiono from 84 to 79 while keeping him clearly ahead on seat math and Prabowo-protégé positioning."
+  },
+  {
+    "t": "2026-12-11T13:18:57+07:00",
+    "sug": 84,
+    "amr": 16,
+    "label": "LLM multi-source score #10",
+    "reasoning": "gnews-angle is the only genuinely new signal: the Gerindra MPR faction formally declared full support for Sugiono and the session opened with 715 of ~1000 members present, which favours the Gerindra-anchored coalition bloc and lifts Sug back toward the mid-80s from the 79 reading at 13:08. No source announces a result — items remain procedural (consensus-vs-voting disputes from Gerindra/PKS/PDI-P/Perludem, tightened candidate verification, 'front runner' framing with Prabowo officially neutral) — so the plenary is still open and this is not final. Amran retains residual upside from his economic-vision MPR speech and the 'spare tyre'/anti-second-power-centre sentiment in ABC and Jakarta Post coverage, but nothing yet indicates a vote split."
   }
 ]
