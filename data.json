@@ -158,5 +158,17 @@
       "'Spare tyre' framing (ABC) and 'Prabowo officially neutral' (Asia News Network) keep Prabowo-endorsement leverage for Sugiono as the dominant structural factor"
     ],
     "reasoning": "No source has announced a result, so this stays a pre-decision update rather than a final call. The main mover is the Jakarta Post/The Star 'Amran gains favour as Sugiono courts coalition support' angle, which nudges Amran from ~15% to ~17% by suggesting coalition math is not fully locked behind Sugiono. Gerindra's preference for consensus over voting, plus PKS's prediction of a ballot and PDI-P's procedural reading, adds tail risk to a contested outcome, while Sugiono's front-runner status and Prabowo linkage keep him dominant."
+  },
+  {
+    "t": "2026-12-11T15:06:52+07:00",
+    "sug": 84,
+    "amr": 16,
+    "label": "LLM multi-source score #22",
+    "drivers": [
+      "Fraksi Gerindra MPR 'Dukungan Penuh' untuk Sugiono (investor.id) keeps the coalition-anchored edge intact",
+      "Antara live English feed still shows both plenary speeches minutes old and gnews-angle procedural (715 of ~1,000 members present) — no winner announced",
+      "No new Amran-specific signal since score #21; 'spare tyre'/Prabowo-neutrality framing unchanged"
+    ],
+    "reasoning": "All sources remain procedural: Prabowo is still 'seeking coalition consensus', Sugiono is 'seen as front runner' while officially neutral, and Amran's items are campaign-speech coverage (economic vision, agricultural transformation). The Gerindra MPR faction's full endorsement plus a 715-member quorum keeps Sugiono as the plurality pick, but the absence of any announced result and the 'spare tyre'/pragmatic-consensus framing means Amran retains a real minority path. Score nudged back from 83/17 to 84/16 on the Gerindra endorsement signal; not final until a source announces the winner."
   }
 ]
