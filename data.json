@@ -82,5 +82,12 @@
     "amr": 15,
     "label": "LLM multi-source score #11",
     "reasoning": "gnews-angle is entirely background/context (diploma scandal, Prabowo nominating two candidates, the '7-step' MPR explainer) with no result announcement, so it adds no decisive movement. Antara's homepage still shows the plenary live and undecided — 'Sidang Paripurna MPR diskor dan dimulai lagi pukul 14.00 WIB' plus Muzani's 'musyawarah penuh kekeluargaan' framing — which keeps the Gerindra-anchored consensus route (and thus Sugiono) marginally ahead, nudging the score back from 84/16 to 85/15. With the vote still unresolved and no outlet declaring a winner, the result flag stays false."
+  },
+  {
+    "t": "2026-12-11T13:39:42+07:00",
+    "sug": 85,
+    "amr": 15,
+    "label": "LLM multi-source score #12",
+    "reasoning": "No source yet announces a result: gnews-main/sug/amran remain procedural ('seeks coalition consensus', 'seen as front runner', Amran's MPR speech) and the new gnews-vote/antara items show the mechanism itself unresolved — Gerindra wants consensus, PKS predicts a vote, PDI-P says consensus only after two failed ballots, and Demokrat's Dede Yusuf calls the joint MPR meeting still 'deadlock' on musyawarah vs voting. That procedural uncertainty plus Gerindra's formal full backing of Sugiono and consistent 'front runner' framing holds the score at ~85/15, with the residual 15% reflecting the real chance that a contested ballot or coalition horse-trading favours the non-party Amran. Not final until a source reports the declared winner."
   }
 ]
