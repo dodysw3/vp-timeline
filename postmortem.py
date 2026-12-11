@@ -46,7 +46,7 @@ def main():
     ws=subprocess.run(["gh","api","repos/dodysw3/vp-timeline/contents/worldmodel.json","--jq",".sha"],capture_output=True,text=True).stdout.strip()
     if ws: subprocess.run(["gh","api","-X","PUT","repos/dodysw3/vp-timeline/contents/worldmodel.json","-f",f"message=world-model {ts}","-f",f"content={base64.b64encode(open('worldmodel.json','rb').read()).decode()}","-f",f"sha={ws}"],capture_output=True,text=True)
     sha=subprocess.run(["gh","api","repos/dodysw3/vp-timeline/contents/data.json","--jq",".sha"],capture_output=True,text=True).stdout.strip()
-    import base64; b64=base64.b64encode(open("data.json","rb").read()).decode()
+    b64=base64.b64encode(open("data.json","rb").read()).decode()
     subprocess.run(["gh","api","-X","PUT","repos/dodysw3/vp-timeline/contents/data.json","-f",f"message=post-mortem {ts}","-f",f"content={b64}","-f",f"sha={sha}"],capture_output=True,text=True)
     print(f"post-mortem #{len(d)}: scores={sug}/{amr}; lessons={len(lessons)}")
 
