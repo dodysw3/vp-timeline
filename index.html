@@ -191,9 +191,10 @@ function setLang(l){LANG=l;$('len').classList.toggle('on',l==='en');$('lid').cla
 function fmt(t){return new Date(t).toLocaleString(LANG==='id'?'id-ID':'en-GB',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'Asia/Jakarta'})+' WIB';}
 function tick(){$('clock').textContent=new Date().toLocaleString('en-GB',{weekday:'short',day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit',second:'2-digit',timeZone:'Asia/Jakarta'})+' WIB';}
 setInterval(tick,1000);tick();
-function openM(i){const d=DATA[i];$('m-t').textContent=fmt(d.t)+' — '+(d.label||'');
+function etxt(e){return (e&&e.id&&LANG==='id')?e.id:e;}
+function openM(i){const d=DATA[i];const L=etxt(d);$('m-t').textContent=fmt(d.t)+' — '+(d.label||'');
   $('m-p').innerHTML='<span style="color:var(--sug)">Sugiono '+d.sug+'%</span> · <span style="color:var(--amr)">Amran '+d.amr+'%</span>';
-  $('m-b').textContent=d.reasoning||'';$('modal').classList.add('open');}
+  $('m-b').textContent=L.reasoning||'';$('modal').classList.add('open');}
 function closeM(){$('modal').classList.remove('open');}
 $('modal').addEventListener('click',e=>{if(e.target.id==='modal')closeM();});
 function pick(o){return (o&&o.id&&LANG==='id')?o.id:o;}
@@ -204,8 +205,8 @@ function render(){
   $('f-s').style.width=last.sug+'%';$('f-a').style.width=last.amr+'%';
   if(!window.FINAL)$('cb-status').textContent=last.sug>=last.amr?(LANG==='id'?'Sugiono diunggulkan':'Sugiono projected'):(LANG==='id'?'Amran diunggulkan':'Amran projected');
   if(!window.FINAL&&/FINAL/.test(String(last.label||'')))markFinal(last.sug>last.amr?'Amran':'Sugiono');
-  const diff=last.sug-prev.sug;const dr=last.drivers||[];
-  let story='<p class="lede2">'+(last.reasoning||'')+'</p>';
+  const diff=last.sug-prev.sug;const L=etxt(last);const dr=L.drivers||last.drivers||[];
+  let story='<p class="lede2">'+(L.reasoning||'')+'</p>';
   if(diff!==0&&dr.length){story+='<div class="keypoints"><div class="kt">'+T('why')+' · '+(diff>0?'+':'')+diff+' pts · Sugiono '+prev.sug+'% → '+last.sug+'%</div><ul>'+dr.map(x=>'<li>'+x+'</li>').join('')+'</ul></div>';}
   $('story').innerHTML=story;
   new Chart($('chart'),{type:'line',data:{labels:DATA.map(d=>fmt(d.t)),datasets:[
@@ -224,6 +225,7 @@ fetch('data.json?t='+Date.now()).then(r=>r.json()).then(d=>{DATA=d;render();});
 fetch('final.json?t='+Date.now()).then(r=>r.json()).then(f=>{if(f&&f.final)markFinal(f.winner);}).catch(()=>{});
 fetch('postmortem.json?t='+Date.now()).then(r=>r.json()).then(p=>{const c=pick(p);
   $('pm').innerHTML='<p class="lede2">'+(c.accountability||'')+'</p><div class="keypoints"><div class="kt">'+(LANG==='id'?'Pelajaran':'Lessons')+'</div><ul>'+(c.lessons||[]).map(x=>'<li>'+x+'</li>').join('')+'</ul></div>';}).catch(()=>{});
+window.__pm=function(p){const c=pick(p);return c;};
 fetch('worldmodel.json?t='+Date.now()).then(r=>r.json()).then(w=>{const c=pick(w);
   $('wm').innerHTML='<p class="lede2">'+(c.summary||'')+'</p><p><b>'+(LANG==='id'?'Model dunia:':'World model:')+'</b> '+(c.world_model||'')+'</p><div class="keypoints"><div class="kt">'+(LANG==='id'?'Pelajaran':'Lessons')+'</div><ul>'+(c.lessons||[]).map(x=>'<li>'+x+'</li>').join('')+'</ul></div>';}).catch(()=>{});
 fetch('theory.json?t='+Date.now()).then(r=>r.json()).then(t=>{const c=pick(t);
