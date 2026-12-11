@@ -138,6 +138,11 @@
     <h2>Post-mortem · why the model was wrong (cumulative)</h2>
     <div id="pm"></div>
   </div>
+
+  <div class="card" style="margin-top:16px" id="wmcard">
+    <h2>World-model update · how Indonesia actually decides</h2>
+    <div id="wm"></div>
+  </div>
 </div>
 
 <div class="modal" id="modal"><div class="box">
@@ -188,6 +193,12 @@ function render(){
     (e.reasoning?'<div class="pmr">'+e.reasoning+'</div>':'')+'</div>').join('')||'<div class="none">none yet</div>';
 }
 fetch('data.json?t='+Date.now()).then(r=>r.json()).then(d=>{DATA=d;render();});
+fetch('worldmodel.json?t='+Date.now()).then(r=>r.json()).then(w=>{
+  $('wm').innerHTML='<div class="pmt">updated '+fmt(w.updated)+'</div>'+
+    '<div class="pmr" style="color:#d1d5db">'+w.summary+'</div>'+
+    '<div class="pmr" style="color:#d1d5db"><b>World model:</b> '+w.world_model+'</div>'+
+    '<ul>'+w.lessons.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
+}).catch(()=>{});
 </script>
 </body>
 </html>
