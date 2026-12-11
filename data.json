@@ -4,147 +4,231 @@
     "sug": 67,
     "amr": 33,
     "label": "Baseline prediction (pre-session)",
-    "reasoning": "Sugiono is the declared front-runner (AP). Support map: Gerindra, NasDem, PAN and likely PDIP lean Sugiono; only Golkar formally backed Amran (after leaning Sugiono); Demokrat/PKS undecided; DPD split. Mechanism is consensus-first, then vote, then presidential tiebreak. Gerindra's explicit warning that the VP must not become a 2029 rival fits the loyalist profile, not an independent businessman. Amran's case: rice-self-sufficiency record, capital for populist programs, Golkar endorsement, non-partisan/outer-Java balance. Net: Sugiono favored but genuinely close."
+    "reasoning": "Sugiono is the declared front-runner (AP). Support map: Gerindra, NasDem, PAN and likely PDIP lean Sugiono; only Golkar formally backed Amran (after leaning Sugiono); Demokrat/PKS undecided; DPD split. Mechanism is consensus-first, then vote, then presidential tiebreak. Gerindra's explicit warning that the VP must not become a 2029 rival fits the loyalist profile, not an independent businessman. Amran's case: rice-self-sufficiency record, capital for populist programs, Golkar endorsement, non-partisan/outer-Java balance. Net: Sugiono favored but genuinely close.",
+    "id": {
+      "reasoning": "Sugiono adalah calon terdepan yang dideklarasikan (AP). Peta dukungan: Gerindra, NasDem, PAN dan kemungkinan PDIP condong ke Sugiono; hanya Golkar yang secara resmi mendukung Amran (setelah sebelumnya condong ke Sugiono); Demokrat/PKS belum memutuskan; DPD terpecah. Mekanismenya: konsensus dulu, lalu voting, lalu tiebreak kepresidenan. Peringatan eksplisit Gerindra bahwa Wapres tidak boleh menjadi rival di 2029 cocok dengan profil loyalis, bukan pengusaha independen. Kasus Amran: rekor swasembada beras, modal untuk program populis, dukungan Golkar, keseimbangan non-partai/luar Jawa. Netto: Sugiono diunggulkan tapi benar-benar ketat.",
+      "drivers": []
+    }
   },
   {
     "t": "2026-12-11T11:18:00+07:00",
     "sug": 77,
     "amr": 23,
     "label": "Updated after full support-map + seat arithmetic",
-    "reasoning": "Arithmetic is decisively Sugiono's: Gerindra(86)+NasDem(68)+PKB(68)+PAN(48)+PKS(53)=324 without PDIP; +PDIP(110)=434 of 580 DPR seats, well past the 367 majority. Amran's ceiling is Golkar(102)+Demokrat(44)+a DPD slice and needs cross-bloc defections. Straits Times: 'signs of Sugiono being elected are increasingly clear'; Gerindra MPR chair wants a VP who understands Prabowo's style; NasDem sec-gen says all seven coalition sec-gens are 'of one mind' for Sugiono; Wawan Mas'udi: 'Prabowo seems to be leaning more towards Sugiono.' Practical logic: picking Sugiono keeps Amran as agri minister ('finding a new minister is harder than finding a VP'). Golkar's flip reads as leverage, not conviction. Confidence raised to ~75-80%."
+    "reasoning": "Arithmetic is decisively Sugiono's: Gerindra(86)+NasDem(68)+PKB(68)+PAN(48)+PKS(53)=324 without PDIP; +PDIP(110)=434 of 580 DPR seats, well past the 367 majority. Amran's ceiling is Golkar(102)+Demokrat(44)+a DPD slice and needs cross-bloc defections. Straits Times: 'signs of Sugiono being elected are increasingly clear'; Gerindra MPR chair wants a VP who understands Prabowo's style; NasDem sec-gen says all seven coalition sec-gens are 'of one mind' for Sugiono; Wawan Mas'udi: 'Prabowo seems to be leaning more towards Sugiono.' Practical logic: picking Sugiono keeps Amran as agri minister ('finding a new minister is harder than finding a VP'). Golkar's flip reads as leverage, not conviction. Confidence raised to ~75-80%.",
+    "id": {
+      "reasoning": "Aritmetika kursi tegas menguntungkan Sugiono: Gerindra(86)+NasDem(68)+PKB(68)+PAN(48)+PKS(53)=324 tanpa PDIP; +PDIP(110)=434 dari 580 kursi DPR, jauh di atas ambang 367. Langit-langit Amran adalah Golkar(102)+Demokrat(44)+sepotong DPD dan butuh deserihan lintas blok. Straits Times: 'tanda-tanda Sugiono terpilih semakin jelas'; ketua MPR dari Gerindra ingin Wapres yang paham gaya Prabowo; sekjen NasDem bilang ketujuh sekjen koalisi 'satu suara' untuk Sugiono; Wawan Mas'udi: 'Prabowo tampaknya semakin condong ke Sugiono.' Logika praktis: memilih Sugiono membuat Amran tetap jadi menteri pertanian ('mencari menteri baru lebih susah daripada mencari wapres'). Pembalikan sikap Golkar terbaca sebagai tawar-menawar, bukan keyakinan. Keyakinan dinaikkan ke ~75-80%.",
+      "drivers": []
+    }
   },
   {
     "t": "2026-12-11T11:22:00+07:00",
     "sug": 82,
     "amr": 18,
     "label": "Orang-dalam (insider) call",
-    "reasoning": "Hearing the rooms, not the press releases. Prabowo (the end user) wants an extension of himself, not a second power center -> Sugiono. Gerindra war-room is publicly all-in for Sugiono; the strongmen (Dasco, Muzani) have a flicker preferring non-party Amran but it's subordinate to Prabowo's word. Megawati/PDIP effectively backs Sugiono for stability after the Gibran implosion. Golkar's Amran flip is bargaining (portfolio / 2029 slot), not conviction. SBY/Demokrat go with consensus. DPD gives Amran regional votes but can't stop a 434-vote bloc. Tiebreak picks the loyalist. One failure mode (~15-20%): Prabowo changes his mind at the altar and steers to Amran for public optics. Verdict: Sugiono ~80-85%."
+    "reasoning": "Hearing the rooms, not the press releases. Prabowo (the end user) wants an extension of himself, not a second power center -> Sugiono. Gerindra war-room is publicly all-in for Sugiono; the strongmen (Dasco, Muzani) have a flicker preferring non-party Amran but it's subordinate to Prabowo's word. Megawati/PDIP effectively backs Sugiono for stability after the Gibran implosion. Golkar's Amran flip is bargaining (portfolio / 2029 slot), not conviction. SBY/Demokrat go with consensus. DPD gives Amran regional votes but can't stop a 434-vote bloc. Tiebreak picks the loyalist. One failure mode (~15-20%): Prabowo changes his mind at the altar and steers to Amran for public optics. Verdict: Sugiono ~80-85%.",
+    "id": {
+      "reasoning": "Mendengar suasana ruangan, bukan siaran pers. Prabowo (pemakai akhir) ingin perpanjangan dirinya, bukan pusat kekuasaan kedua -> Sugiono. Ruang perang Gerindra secara publik all-in untuk Sugiono; para strongman (Dasco, Muzani) ada kedipan preference ke Amran non-partai tapi itu di bawah kata-kata Prabowo. Megawati/PDIP efektif mendukung Sugiono demi stabilitas setelah keruntuhan Gibran. Pembalikan Amran oleh Golkar adalah tawar-menawar (portofolio / kursi 2029), bukan keyakinan. SBY/Demokrat ikut konsensus. DPD memberi Amran suara daerah tapi tak bisa menghentikan blok 434 suara. Tiebreak memilih sang loyalis. Satu mode kegagalan (~15-20%): Prabowo berubah pikiran di altar dan mengarah ke Amran demi optik publik. Verdict: Sugiono ~80-85%.",
+      "drivers": []
+    }
   },
   {
     "t": "2026-12-11T12:47:26+07:00",
     "sug": 86,
     "amr": 14,
     "label": "LLM read-and-score #9",
-    "reasoning": "The MPR speaker's line that the new VP 'must ensure success of Prabowo's programs' and the repeated 'Sugiono front runner' framing keep the Gerindra-anchored bloc aligned with Sugiono, holding the seat arithmetic (324-434 of 580) as decisive. The only counter-signal is 'Prabowo seeks coalition consensus,' which hints at a possible cross-bloc compromise and gives Amran a small tail, plus Amran's own MPR speech and dedication pledge show he is still actively courting non-Gerindra seats. Net effect is a one-point trim from 87/13 rather than a directional change; no new decisive information in the closed-door consultation."
+    "reasoning": "The MPR speaker's line that the new VP 'must ensure success of Prabowo's programs' and the repeated 'Sugiono front runner' framing keep the Gerindra-anchored bloc aligned with Sugiono, holding the seat arithmetic (324-434 of 580) as decisive. The only counter-signal is 'Prabowo seeks coalition consensus,' which hints at a possible cross-bloc compromise and gives Amran a small tail, plus Amran's own MPR speech and dedication pledge show he is still actively courting non-Gerindra seats. Net effect is a one-point trim from 87/13 rather than a directional change; no new decisive information in the closed-door consultation.",
+    "id": {
+      "reasoning": "Pernyataan ketua MPR bahwa Wapres baru 'harus memastikan keberhasilan program Prabowo' dan framing berulang 'Sugiono front runner' menjaga blok ber-jangkar Gerindra tetap selaras dengan Sugiono, dengan aritmetika kursi (324-434 dari 580) sebagai penentu. Satu-satunya sinyal lawan adalah 'Prabowo seeks coalition consensus', yang mengisyaratkan kemungkinan kompromi lintas blok dan memberi Amran ekor kecil, ditambah pidato MPR Amran sendiri dan ikrar pengabdiannya yang menunjukkan ia masih aktif memerekrut kursi non-Gerindra. Efek netonya pemangkasan satu poin dari 87/13, bukan perubahan arah; tidak ada informasi menentukan baru dalam konsultasi tertutup.",
+      "drivers": []
+    }
   },
   {
     "t": "2026-12-11T12:52:43+07:00",
     "sug": 88,
     "amr": 12,
     "label": "LLM read-and-score #4",
-    "reasoning": "All ten headlines remain pre- or in-session framing ('to elect new VP on Friday', 'seeks coalition consensus ahead of', 'front runner', Amran's MPR speech and red-tie arrival) with no result announcement, so the race is not yet final. The seat arithmetic still dominates: Gerindra+NasDem+PKB+PAN+PKS = 324 and up to 434 with PDIP against a 367 threshold, while Amran's ceiling is Golkar+Demokrat plus a partial DPD sliver. The MPR speaker's 'must ensure success of Prabowo's programs' line and Prabowo's deliberately neutral-but-consensus-seeking posture keep the Gerindra-anchored bloc locked on Sugiono, so I nudge from 86 to 88 and treat Amran as a tail risk dependent on Golkar/Demokrat discipline and a DPD upset."
+    "reasoning": "All ten headlines remain pre- or in-session framing ('to elect new VP on Friday', 'seeks coalition consensus ahead of', 'front runner', Amran's MPR speech and red-tie arrival) with no result announcement, so the race is not yet final. The seat arithmetic still dominates: Gerindra+NasDem+PKB+PAN+PKS = 324 and up to 434 with PDIP against a 367 threshold, while Amran's ceiling is Golkar+Demokrat plus a partial DPD sliver. The MPR speaker's 'must ensure success of Prabowo's programs' line and Prabowo's deliberately neutral-but-consensus-seeking posture keep the Gerindra-anchored bloc locked on Sugiono, so I nudge from 86 to 88 and treat Amran as a tail risk dependent on Golkar/Demokrat discipline and a DPD upset.",
+    "id": {
+      "reasoning": "Semua sepuluh headline masih framing pra-atau saat sidang ('to elect new VP on Friday', 'seeks coalition consensus ahead of', 'front runner', pidato MPR Amran dan kedatangan dengan dasi merah) tanpa pengumuman hasil, jadi persaingan belum final. Aritmetika kursi masih mendominasi: Gerindra+NasDem+PKB+PAN+PKS = 324 dan hingga 434 dengan PDIP terhadap ambang 367, sementara langit-langit Amran adalah Golkar+Demokrat plus sepotong kecil DPD. Pernyataan ketua MPR 'must ensure success of Prabowo's programs' dan sikap Prabowo yang sengaja netral-tapi-mencari-konsensus mengunci blok ber-jangkar Gerindra pada Sugiono, jadi saya geser dari 86 ke 88 dan memperlakukan Amran sebagai tail risk yang bergantung pada disiplin Golkar/Demokrat dan kejutan DPD.",
+      "drivers": []
+    }
   },
   {
     "t": "2026-12-11T12:55:10+07:00",
     "sug": 88,
     "amr": 12,
     "label": "LLM multi-source score #5",
-    "reasoning": "No source announces a result: google-news items are still procedural framing (Prabowo 'seeks coalition consensus', MPR speaker on 'harmony', former leaders invited, Amran's MPR speech), and antara/abc/tempo/straits carry no plenary outcome, so the race is not final. The seat arithmetic and Gerindra-anchored bloc alignment that drove the 86-88 band remain intact, with Amran's only formal backing (G Golkar) plus undecided Demokrat/PKS still short of 367. With no new countable signal, I hold the previous 88/12 rather than drifting."
+    "reasoning": "No source announces a result: google-news items are still procedural framing (Prabowo 'seeks coalition consensus', MPR speaker on 'harmony', former leaders invited, Amran's MPR speech), and antara/abc/tempo/straits carry no plenary outcome, so the race is not final. The seat arithmetic and Gerindra-anchored bloc alignment that drove the 86-88 band remain intact, with Amran's only formal backing (G Golkar) plus undecided Demokrat/PKS still short of 367. With no new countable signal, I hold the previous 88/12 rather than drifting.",
+    "id": {
+      "reasoning": "Tidak ada sumber yang mengumumkan hasil: item google-news masih framing prosedural (Prabowo 'seeks coalition consensus', ketua MPR soal 'harmony', mantan pemimpin diundang, pidato MPR Amran), dan antara/abc/tempo/straits tidak membawa hasil paripurna, jadi persaingan belum final. Aritmetika kursi dan keselarasan blok ber-jangkar Gerindra yang mendorong rentang 86-88 tetap utuh, dengan dukungan formal Amran (hanya Golkar) plus Demokrat/PKS yang belum memutuskan masih di bawah 367. Tanpa sinyal baru yang bisa dihitung, saya mempertahankan 88/12 sebelumnya alih-alih bergeser.",
+      "drivers": []
+    }
   },
   {
     "t": "2026-12-11T12:55:26+07:00",
     "sug": 89,
     "amr": 11,
     "label": "LLM multi-source score #6",
-    "reasoning": "No source announces a result: google-news items are still procedural (Prabowo 'seeks coalition consensus', MPR speaker on 'harmony', former leaders invited, Sugiono 'seen as front runner' with Prabowo officially neutral, Amran's MPR speech), and the antara feed adds only one campaign item (Amran as candidate number one on food/energy sovereignty) plus unrelated economy/police stories. Tempo and Straits returned only page navigation, ABC is Australian news, and there is no reddit/x sentiment signal, so nothing displaces the Gerindra-anchored arithmetic (Gerindra+NasDem+PKB+PAN+PKS = 324 without PDIP). I hold the score near the prior 88 and nudge one point on the persistent front-runner framing, with the race still open pending the plenary vote."
+    "reasoning": "No source announces a result: google-news items are still procedural (Prabowo 'seeks coalition consensus', MPR speaker on 'harmony', former leaders invited, Sugiono 'seen as front runner' with Prabowo officially neutral, Amran's MPR speech), and the antara feed adds only one campaign item (Amran as candidate number one on food/energy sovereignty) plus unrelated economy/police stories. Tempo and Straits returned only page navigation, ABC is Australian news, and there is no reddit/x sentiment signal, so nothing displaces the Gerindra-anchored arithmetic (Gerindra+NasDem+PKB+PAN+PKS = 324 without PDIP). I hold the score near the prior 88 and nudge one point on the persistent front-runner framing, with the race still open pending the plenary vote.",
+    "id": {
+      "reasoning": "Tidak ada sumber yang mengumumkan hasil: item google-news masih prosedural (Prabowo 'seeks coalition consensus', ketua MPR soal 'harmony', mantan pemimpin diundang, Sugiono 'seen as front runner' dengan Prabowo resmi netral, pidato MPR Amran), dan feed antara hanya menambah satu item kampanye (Amran sebagai calon nomor satu soal kedaulatan pangan/energi) plus cerita ekonomi/polisi yang tak terkait. Tempo dan Straits hanya mengembalikan navigasi halaman, ABC adalah berita Australia, dan tidak ada sinyal sentimen reddit/x, jadi tidak ada yang menggeser aritmetika ber-jangkar Gerindra (Gerindra+NasDem+PKB+PAN+PKS = 324 tanpa PDIP). Saya mempertahankan skor di sekitar 88 sebelumnya dan menambah satu poin karena framing front-runner yang persisten, dengan persaingan masih terbuka menunggu voting paripurna.",
+      "drivers": []
+    }
   },
   {
     "t": "2026-12-11T12:57:05+07:00",
     "sug": 85,
     "amr": 15,
     "label": "LLM multi-source score #7",
-    "reasoning": "No source yet announces a result: gnews items remain procedural (Prabowo 'seeks coalition consensus', MPR speaker on 'harmony', former leaders invited, 'Amran, Sugiono arrive at MPR for Friday VP vote plenary'), and antara/abc/tempo/straits carry no verdict, so the final flag stays off. The one genuinely new signal is Kompas' 'PAN Shifts Support to Amran Sulaiman... Following Prabowo's Direction', which cuts against the Gerindra-anchored arithmetic and trims Sugiono from ~89 to 85; Gerindra's push for consensus and PKS' voting forecast are mechanism noise, not candidate movement. Seat math still favours Sugiono (Gerindra+PKB+NasDem base plus possible PDIP/Demokrat), and the 'spare tyre' framing keeps the office subordinate to Prabowo, which suits his protégé."
+    "reasoning": "No source yet announces a result: gnews items remain procedural (Prabowo 'seeks coalition consensus', MPR speaker on 'harmony', former leaders invited, 'Amran, Sugiono arrive at MPR for Friday VP vote plenary'), and antara/abc/tempo/straits carry no verdict, so the final flag stays off. The one genuinely new signal is Kompas' 'PAN Shifts Support to Amran Sulaiman... Following Prabowo's Direction', which cuts against the Gerindra-anchored arithmetic and trims Sugiono from ~89 to 85; Gerindra's push for consensus and PKS' voting forecast are mechanism noise, not candidate movement. Seat math still favours Sugiono (Gerindra+PKB+NasDem base plus possible PDIP/Demokrat), and the 'spare tyre' framing keeps the office subordinate to Prabowo, which suits his protégé.",
+    "id": {
+      "reasoning": "Belum ada sumber yang mengumumkan hasil: item gnews tetap prosedural (Prabowo 'seeks coalition consensus', ketua MPR soal 'harmony', mantan pemimpin diundang, 'Amran, Sugiono tiba di MPR untuk paripurna pemilihan Wapres Jumat'), dan antara/abc/tempo/straits tidak membawa vonis, jadi flag FINAL tetap off. Satu-satunya sinyal benar-benar baru adalah Kompas' 'PAN Shifts Support to Amran Sulaiman... Following Prabowo's Direction', yang melawan aritmetika ber-jangkar Gerindra dan memangkas Sugiono dari ~89 ke 85; dorongan Gerindra ke konsensus dan prakiraan voting PKS adalah kebisingan mekanisme, bukan pergerakan kandidat. Hitung kursi masih menguntungkan Sugiono (basis Gerindra+PKB+NasDem plus kemungkinan PDIP/Demokrat), dan framing 'spare tyre' menjaga office itu tetap di bawah Prabowo, yang cocok untuk anak asuhnya.",
+      "drivers": []
+    }
   },
   {
     "t": "2026-12-11T12:57:48+07:00",
     "sug": 84,
     "amr": 16,
     "label": "LLM multi-source score #8",
-    "reasoning": "No source announces a result yet: gnews-main/sug/amran/vote are still procedural ('seeks coalition consensus', speaker on 'harmony', former leaders invited, 'Amran, Sugiono arrive at MPR for Friday VP vote plenary'), and antara/abc/tempo/straits carry only unrelated or non-committal items. Two moves trim Sugiono slightly from 85: Kompas' 'PAN Shifts Support to Amran Sulaiman as Vice President, Following Prabowo's Direction' plus Gerindra's consensus-first posture and Prabowo's active coalition-wooing imply a genuine compromise lane, while PKS' 'consensus hard to achieve' keeps a live vote scenario. Sugiono stays ahead on the Asia News Network front-runner framing, Gerindra/NasDem/PKB/PKS seat arithmetic past 367, and the 'spare tyre' critique that favours a Prabowo-continuity pick."
+    "reasoning": "No source announces a result yet: gnews-main/sug/amran/vote are still procedural ('seeks coalition consensus', speaker on 'harmony', former leaders invited, 'Amran, Sugiono arrive at MPR for Friday VP vote plenary'), and antara/abc/tempo/straits carry only unrelated or non-committal items. Two moves trim Sugiono slightly from 85: Kompas' 'PAN Shifts Support to Amran Sulaiman as Vice President, Following Prabowo's Direction' plus Gerindra's consensus-first posture and Prabowo's active coalition-wooing imply a genuine compromise lane, while PKS' 'consensus hard to achieve' keeps a live vote scenario. Sugiono stays ahead on the Asia News Network front-runner framing, Gerindra/NasDem/PKB/PKS seat arithmetic past 367, and the 'spare tyre' critique that favours a Prabowo-continuity pick.",
+    "id": {
+      "reasoning": "Belum ada sumber yang mengumumkan hasil: gnews-main/sug/amran/vote masih prosedural ('seeks coalition consensus', ketua MPR soal 'harmony', mantan pemimpin diundang, 'Amran, Sugiono tiba di MPR untuk paripurna pemilihan Wapres Jumat'), dan antara/abc/tempo/straits hanya membawa item tak terkait atau tanpa komitmen. Dua gerakan memangkas Sugiono sedikit dari 85: Kompas' 'PAN Shifts Support to Amran Sulaiman as Vice President, Following Prabowo's Direction' plus sikap Gerindra yang konsensus-dulu dan aktifnya Prabowo merayu koalisi menyiratkan jalur kompromi yang nyata, sementara 'consensus hard to achieve' dari PKS menjaga skenario voting tetap hidup. Sugiono tetap di depan berkat framing front-runner Asia News Network, aritmetika kursi Gerindra/NasDem/PKB/PKS melewati 367, dan kritik 'spare tyre' yang menguntungkan pilihan berkelanjutan-Prabowo.",
+      "drivers": []
+    }
   },
   {
     "t": "2026-12-11T13:08:30+07:00",
     "sug": 79,
     "amr": 21,
     "label": "LLM multi-source score #9",
-    "reasoning": "Antara's live homepage confirms the plenary is still in progress and undecided — 'Sidang Paripurna MPR diskor dan dimulai lagi pukul 14.00 WIB', 'MPR setujui empat alternatif cara pemilihan wakil presiden', Gerindra's Dasco meeting 'jelang pemilihan wapres', and 9,564 personnel on standby — so no result has been announced and the FINAL flag stays off. The one genuinely new signal is Kompas' 'PAN Shifts Support to Amran Sulaiman as Vice President, Following Prabowo's Direction', which breaks part of the Gerindra+NasDem+PKB+PAN+PKS=324 arithmetic that had underpinned the 84-88% band and implies Prabowo is hedging rather than fully delivering Sugiono. Jakarta Post/The Star's 'Amran gains favour as Sugiono courts coalition support' corroborates that Amran is picking up cross-bloc interest, trimming Sugiono from 84 to 79 while keeping him clearly ahead on seat math and Prabowo-protégé positioning."
+    "reasoning": "Antara's live homepage confirms the plenary is still in progress and undecided — 'Sidang Paripurna MPR diskor dan dimulai lagi pukul 14.00 WIB', 'MPR setujui empat alternatif cara pemilihan wakil presiden', Gerindra's Dasco meeting 'jelang pemilihan wapres', and 9,564 personnel on standby — so no result has been announced and the FINAL flag stays off. The one genuinely new signal is Kompas' 'PAN Shifts Support to Amran Sulaiman as Vice President, Following Prabowo's Direction', which breaks part of the Gerindra+NasDem+PKB+PAN+PKS=324 arithmetic that had underpinned the 84-88% band and implies Prabowo is hedging rather than fully delivering Sugiono. Jakarta Post/The Star's 'Amran gains favour as Sugiono courts coalition support' corroborates that Amran is picking up cross-bloc interest, trimming Sugiono from 84 to 79 while keeping him clearly ahead on seat math and Prabowo-protégé positioning.",
+    "id": {
+      "reasoning": "Homepage live Antara mengonfirmasi paripurna masih berjalan dan belum ada keputusan — 'Sidang Paripurna MPR diskor dan dimulai lagi pukul 14.00 WIB', 'MPR setujui empat alternatif cara pemilihan wakil presiden', rapat Dasco dari Gerindra 'jelang pemilihan wapres', dan 9.564 personel siaga — jadi belum ada hasil yang diumumkan dan flag FINAL tetap off. Satu-satunya sinyal benar-benar baru adalah Kompas' 'PAN Shifts Support to Amran Sulaiman as Vice President, Following Prabowo's Direction', yang memecah sebagian aritmetika Gerindra+NasDem+PKB+PAN+PKS=324 yang menopang rentang 84-88% dan menyiratkan Prabowo sedang hedging alih-alih benar-benar delivering Sugiono. 'Amran gains favour as Sugiono courts coalition support' dari Jakarta Post/The Star menguatkan bahwa Amran mulai menarik minat lintas blok, memangkas Sugiono dari 84 ke 79 sambil tetap menjaganya unggul jelas pada hitung kursi dan posisi sebagai protégé Prabowo.",
+      "drivers": []
+    }
   },
   {
     "t": "2026-12-11T13:18:57+07:00",
     "sug": 84,
     "amr": 16,
     "label": "LLM multi-source score #10",
-    "reasoning": "gnews-angle is the only genuinely new signal: the Gerindra MPR faction formally declared full support for Sugiono and the session opened with 715 of ~1000 members present, which favours the Gerindra-anchored coalition bloc and lifts Sug back toward the mid-80s from the 79 reading at 13:08. No source announces a result — items remain procedural (consensus-vs-voting disputes from Gerindra/PKS/PDI-P/Perludem, tightened candidate verification, 'front runner' framing with Prabowo officially neutral) — so the plenary is still open and this is not final. Amran retains residual upside from his economic-vision MPR speech and the 'spare tyre'/anti-second-power-centre sentiment in ABC and Jakarta Post coverage, but nothing yet indicates a vote split."
+    "reasoning": "gnews-angle is the only genuinely new signal: the Gerindra MPR faction formally declared full support for Sugiono and the session opened with 715 of ~1000 members present, which favours the Gerindra-anchored coalition bloc and lifts Sug back toward the mid-80s from the 79 reading at 13:08. No source announces a result — items remain procedural (consensus-vs-voting disputes from Gerindra/PKS/PDI-P/Perludem, tightened candidate verification, 'front runner' framing with Prabowo officially neutral) — so the plenary is still open and this is not final. Amran retains residual upside from his economic-vision MPR speech and the 'spare tyre'/anti-second-power-centre sentiment in ABC and Jakarta Post coverage, but nothing yet indicates a vote split.",
+    "id": {
+      "reasoning": "gnews-angle adalah satu-satunya sinyal benar-benar baru: fraksi Gerindra di MPR resmi menyatakan dukungan penuh untuk Sugiono dan sidang dibuka dengan 715 dari ~1000 anggota hadir, yang menguntungkan blok koalisi ber-jangkar Gerindra dan mengangkat Sugiono kembali ke tengah 80-an dari pembacaan 79 pada 13:08. Tidak ada sumber yang mengumumkan hasil — item tetap prosedural (sengketa konsensus-vs-voting dari Gerindra/PKS/PDI-P/Perludem, verifikasi kandidat yang diperketat, framing 'front runner' dengan Prabowo resmi netral) — jadi paripurna masih terbuka dan ini bukan final. Amran masih punya upside sisa dari pidato MPR soal visi ekonominya dan sentimen 'spare tyre'/anti-pusat-kekuatan-kedua dalam liputan ABC dan Jakarta Post, tapi belum ada yang menunjukkan pecahnya suara.",
+      "drivers": []
+    }
   },
   {
     "t": "2026-12-11T13:29:19+07:00",
     "sug": 85,
     "amr": 15,
     "label": "LLM multi-source score #11",
-    "reasoning": "gnews-angle is entirely background/context (diploma scandal, Prabowo nominating two candidates, the '7-step' MPR explainer) with no result announcement, so it adds no decisive movement. Antara's homepage still shows the plenary live and undecided — 'Sidang Paripurna MPR diskor dan dimulai lagi pukul 14.00 WIB' plus Muzani's 'musyawarah penuh kekeluargaan' framing — which keeps the Gerindra-anchored consensus route (and thus Sugiono) marginally ahead, nudging the score back from 84/16 to 85/15. With the vote still unresolved and no outlet declaring a winner, the result flag stays false."
+    "reasoning": "gnews-angle is entirely background/context (diploma scandal, Prabowo nominating two candidates, the '7-step' MPR explainer) with no result announcement, so it adds no decisive movement. Antara's homepage still shows the plenary live and undecided — 'Sidang Paripurna MPR diskor dan dimulai lagi pukul 14.00 WIB' plus Muzani's 'musyawarah penuh kekeluargaan' framing — which keeps the Gerindra-anchored consensus route (and thus Sugiono) marginally ahead, nudging the score back from 84/16 to 85/15. With the vote still unresolved and no outlet declaring a winner, the result flag stays false.",
+    "id": {
+      "reasoning": "gnews-angle seluruhnya latar/konteks (skandal ijazah, Prabowo menominasikan dua kandidat, penjelasan MPR '7-step') tanpa pengumuman hasil, jadi tidak menambah pergerakan menentukan. Homepage Antara masih menampilkan paripurna live dan belum memutuskan — 'Sidang Paripurna MPR diskor dan dimulai lagi pukul 14.00 WIB' plus framing Muzani 'musyawarah penuh kekeluargaan' — yang menjaga jalur konsensus ber-jangkar Gerindra (dan dengan itu Sugiono) sedikit unggul, menggeser skor kembali dari 84/16 ke 85/15. Karena voting belum selesai dan tak ada outlet yang mendeklarasikan pemenang, flag hasil tetap false.",
+      "drivers": []
+    }
   },
   {
     "t": "2026-12-11T13:39:42+07:00",
     "sug": 85,
     "amr": 15,
     "label": "LLM multi-source score #12",
-    "reasoning": "No source yet announces a result: gnews-main/sug/amran remain procedural ('seeks coalition consensus', 'seen as front runner', Amran's MPR speech) and the new gnews-vote/antara items show the mechanism itself unresolved — Gerindra wants consensus, PKS predicts a vote, PDI-P says consensus only after two failed ballots, and Demokrat's Dede Yusuf calls the joint MPR meeting still 'deadlock' on musyawarah vs voting. That procedural uncertainty plus Gerindra's formal full backing of Sugiono and consistent 'front runner' framing holds the score at ~85/15, with the residual 15% reflecting the real chance that a contested ballot or coalition horse-trading favours the non-party Amran. Not final until a source reports the declared winner."
+    "reasoning": "No source yet announces a result: gnews-main/sug/amran remain procedural ('seeks coalition consensus', 'seen as front runner', Amran's MPR speech) and the new gnews-vote/antara items show the mechanism itself unresolved — Gerindra wants consensus, PKS predicts a vote, PDI-P says consensus only after two failed ballots, and Demokrat's Dede Yusuf calls the joint MPR meeting still 'deadlock' on musyawarah vs voting. That procedural uncertainty plus Gerindra's formal full backing of Sugiono and consistent 'front runner' framing holds the score at ~85/15, with the residual 15% reflecting the real chance that a contested ballot or coalition horse-trading favours the non-party Amran. Not final until a source reports the declared winner.",
+    "id": {
+      "reasoning": "Belum ada sumber yang mengumumkan hasil: gnews-main/sug/amran tetap prosedural ('seeks coalition consensus', 'seen as front runner', pidato MPR Amran) dan item baru gnews-vote/antara menunjukkan mekanismenya sendiri belum resolved — Gerindra ingin konsensus, PKS memprediksi voting, PDI-P bilang konsensus hanya setelah dua putaran gagal, dan Dede Yusuf dari Demokrat menyebut sidang gabungan MPR masih 'deadlock' soal musyawarah vs voting. Ketidakpastian prosedural itu plus dukungan penuh formal Gerindra untuk Sugiono dan framing 'front runner' yang konsisten menahan skor di ~85/15, dengan sisa 15% mencerminkan peluang nyata bahwa ballot yang diperdebatkan atau tawar-menawar koalisi menguntungkan Amran non-partai. Belum final sampai ada sumber melaporkan pemenang yang diumumkan.",
+      "drivers": []
+    }
   },
   {
     "t": "2026-12-11T13:50:09+07:00",
     "sug": 85,
     "amr": 15,
     "label": "LLM multi-source score #13",
-    "reasoning": "No source announces a result yet: gnews-main/sug/amran/angle remain procedural ('seeks coalition consensus', 'seen as front runner', 'both picks are top choices', Gerindra favouring consensus not voting), and Antara's English feed still shows only the two candidates' plenary speeches from 49 minutes ago. The structural edge stays with Sugiono (Gerindra's largest bloc, Prabowo protégé, front-runner framing by Straits Times/ANN), while the mechanism dispute (PKS pushing voting, PDI-P on consensus-only-after-two-failures) and 'spare tyre' coverage keep a modest Amran tail. Score held at 85/15; final flag stays false until a source declares a winner."
+    "reasoning": "No source announces a result yet: gnews-main/sug/amran/angle remain procedural ('seeks coalition consensus', 'seen as front runner', 'both picks are top choices', Gerindra favouring consensus not voting), and Antara's English feed still shows only the two candidates' plenary speeches from 49 minutes ago. The structural edge stays with Sugiono (Gerindra's largest bloc, Prabowo protégé, front-runner framing by Straits Times/ANN), while the mechanism dispute (PKS pushing voting, PDI-P on consensus-only-after-two-failures) and 'spare tyre' coverage keep a modest Amran tail. Score held at 85/15; final flag stays false until a source declares a winner.",
+    "id": {
+      "reasoning": "Belum ada sumber yang mengumumkan hasil: gnews-main/sug/amran/angle tetap prosedural ('seeks coalition consensus', 'seen as front runner', 'both picks are top choices', Gerindra lebih menyukai konsensus daripada voting), dan feed Inggris Antara masih hanya menampilkan pidato paripurna kedua kandidat dari 49 menit lalu. Keunggulan struktural tetap di Sugiono (blok terbesar Gerindra, protégé Prabowo, framing front-runner dari Straits Times/ANN), sementara sengketa mekanisme (PKS mendorong voting, PDI-P soal konsensus-hanya-setelah-dua-kegagalan) dan liputan 'spare tyre' menjaga ekor Amran yang moderat. Skor ditahan di 85/15; flag final tetap false sampai ada sumber mendeklarasikan pemenang.",
+      "drivers": []
+    }
   },
   {
     "t": "2026-12-11T14:00:47+07:00",
     "sug": 86,
     "amr": 14,
     "label": "LLM multi-source score #14",
-    "reasoning": "No source announces a result: gnews-amran/abc/angle remain procedural (convening, 'final pitch', 'spare tyre' framing), and Antara's live page still shows the plenary running with both candidates' speeches posted minutes ago. The only mechanism news (gnews-vote) is contested — Gerindra pushes consensus, PKS expects voting, PDI-P says consensus only after two failed ballots — which is mildly pro-Sugiono since the Gerindra-chaired MPR and Prabowo's nomination favour the presidential protégé, offset by Amran's non-party/agrarian appeal. Score nudged 85→86 rather than jumping, as consensus and first-ballot outcomes are still open."
+    "reasoning": "No source announces a result: gnews-amran/abc/angle remain procedural (convening, 'final pitch', 'spare tyre' framing), and Antara's live page still shows the plenary running with both candidates' speeches posted minutes ago. The only mechanism news (gnews-vote) is contested — Gerindra pushes consensus, PKS expects voting, PDI-P says consensus only after two failed ballots — which is mildly pro-Sugiono since the Gerindra-chaired MPR and Prabowo's nomination favour the presidential protégé, offset by Amran's non-party/agrarian appeal. Score nudged 85→86 rather than jumping, as consensus and first-ballot outcomes are still open.",
+    "id": {
+      "reasoning": "Belum ada sumber yang mengumumkan hasil: gnews-amran/abc/angle tetap prosedural (pemanggilan sidang, 'final pitch', framing 'spare tyre'), dan halaman live Antara masih menampilkan paripurna berjalan dengan pidato kedua kandidat yang baru beberapa menit lalu. Satu-satunya berita mekanisme (gnews-vote) diperdebatkan — Gerindra mendorong konsensus, PKS mengharapkan voting, PDI-P bilang konsensus hanya setelah dua ballot gagal — yang mildly pro-Sugiono karena MPR yang dipimpin Gerindra dan nominasi Prabowo menguntungkan protégé kepresidenan, diimbangi daya tarik Amran yang non-partai/agraria. Skor digeser 85→86 alih-alih melompat, karena hasil konsensus dan ballot pertama masih terbuka.",
+      "drivers": []
+    }
   },
   {
     "t": "2026-12-11T14:11:35+07:00",
     "sug": 86,
     "amr": 14,
     "label": "LLM multi-source score #15",
-    "reasoning": "No source announces a result: gnews-main/sug/amran/angle remain procedural (Prabowo 'seeks coalition consensus', Sugiono 'seen as front runner', Amran's economic-vision speech, 'final pitch'), and Antara's live page still shows the plenary suspended and resuming at 14.00 WIB with both candidates speaking. Gerindra's formal endorsement plus the Gerindra push for consensus-over-voting keeps Sugiono as the clear front-runner, while the 'spare tyre'/non-party framing and PKS's voting prediction cap him slightly below 90. Score held at 86/14 vs the prior 86/14; final flag stays false until a result headline appears."
+    "reasoning": "No source announces a result: gnews-main/sug/amran/angle remain procedural (Prabowo 'seeks coalition consensus', Sugiono 'seen as front runner', Amran's economic-vision speech, 'final pitch'), and Antara's live page still shows the plenary suspended and resuming at 14.00 WIB with both candidates speaking. Gerindra's formal endorsement plus the Gerindra push for consensus-over-voting keeps Sugiono as the clear front-runner, while the 'spare tyre'/non-party framing and PKS's voting prediction cap him slightly below 90. Score held at 86/14 vs the prior 86/14; final flag stays false until a result headline appears.",
+    "id": {
+      "reasoning": "Belum ada sumber yang mengumumkan hasil: gnews-main/sug/amran/angle tetap prosedural (Prabowo 'seeks coalition consensus', Sugiono 'seen as front runner', pidato visi ekonomi Amran, 'final pitch'), dan halaman live Antara masih menampilkan paripurna diskor dan dilanjutkan pukul 14.00 WIB dengan kedua kandidat berpidato. Dukungan formal Gerindra plus dorongan Gerindra ke konsensus-daripada-voting menjaga Sugiono sebagai front-runner jelas, sementara framing 'spare tyre'/non-partai dan prediksi voting PKS menahannya sedikit di bawah 90. Skor ditahan di 86/14 sama dengan 86/14 sebelumnya; flag final tetap false sampai muncul headline hasil.",
+      "drivers": []
+    }
   },
   {
     "t": "2026-12-11T14:22:18+07:00",
     "sug": 84,
     "amr": 16,
     "label": "LLM multi-source score #16",
-    "reasoning": "No source announces a result yet; Antara's live English feed still shows both candidates' plenary speeches minutes old, and gnews-angle remains procedural (715 of ~1000 members present, three scenarios). The one genuinely new signal is ANTARA's 'Golkar nyatakan dukungan untuk Andi Amran Sulaiman', plus Puan's musyawarah-then-vote rule and PKS's prediction of a contested ballot — both raise Amran's floor and the variance of the mechanism. Gerindra's consensus preference and Sugiono's front-runner framing keep him clear favourite, so the score drifts only slightly from 86/14 to 84/16."
+    "reasoning": "No source announces a result yet; Antara's live English feed still shows both candidates' plenary speeches minutes old, and gnews-angle remains procedural (715 of ~1000 members present, three scenarios). The one genuinely new signal is ANTARA's 'Golkar nyatakan dukungan untuk Andi Amran Sulaiman', plus Puan's musyawarah-then-vote rule and PKS's prediction of a contested ballot — both raise Amran's floor and the variance of the mechanism. Gerindra's consensus preference and Sugiono's front-runner framing keep him clear favourite, so the score drifts only slightly from 86/14 to 84/16.",
+    "id": {
+      "reasoning": "Belum ada sumber yang mengumumkan hasil; feed Inggris Antara yang live masih menampilkan pidato paripurna kedua kandidat berusia beberapa menit, dan gnews-angle tetap prosedural (715 dari ~1000 anggota hadir, tiga skenario). Satu-satunya sinyal benar-benar baru adalah 'Golkar nyatakan dukungan untuk Andi Amran Sulaiman' dari ANTARA, plus aturan Puan musyawarah-dulu-lalu-voting dan prediksi PKS soal ballot yang diperdebatkan — keduanya mengangkat floor Amran dan varians mekanisme. Preferensi Gerindra pada konsensus dan framing front-runner Sugiono menjaga dia tetap favorit jelas, jadi skor hanya bergeser sedikit dari 86/14 ke 84/16.",
+      "drivers": []
+    }
   },
   {
     "t": "2026-12-11T14:32:47+07:00",
     "sug": 85,
     "amr": 15,
     "label": "LLM multi-source score #17",
-    "reasoning": "No source announces a result: gnews-main/sug/amran/angle stay procedural (Prabowo 'seeks coalition consensus', Sugiono 'front runner' but officially neutral, Amran's economic-vision and agricultural-transformation speeches), and gnews-vote still shows the mechanism unresolved (Gerindra favouring consensus, PKS predicting a vote). Antara's live English feed is the only fresh signal and merely confirms both candidates' plenary pitches minutes old, so the score holds at the prior 85/15 level; Gerindra's bloc plus Prabowo's implicit endorsement keeps Sugiono clear favourite, with residual Amran upside if consensus fails and a ballot forces cross-bloc bargaining. Final flag stays off until an outlet reports the declared winner."
+    "reasoning": "No source announces a result: gnews-main/sug/amran/angle stay procedural (Prabowo 'seeks coalition consensus', Sugiono 'front runner' but officially neutral, Amran's economic-vision and agricultural-transformation speeches), and gnews-vote still shows the mechanism unresolved (Gerindra favouring consensus, PKS predicting a vote). Antara's live English feed is the only fresh signal and merely confirms both candidates' plenary pitches minutes old, so the score holds at the prior 85/15 level; Gerindra's bloc plus Prabowo's implicit endorsement keeps Sugiono clear favourite, with residual Amran upside if consensus fails and a ballot forces cross-bloc bargaining. Final flag stays off until an outlet reports the declared winner.",
+    "id": {
+      "reasoning": "Belum ada sumber yang mengumumkan hasil: gnews-main/sug/amran/angle tetap prosedural (Prabowo 'seeks coalition consensus', Sugiono 'front runner' tapi resmi netral, pidato visi ekonomi dan transformasi pertanian Amran), dan gnews-vote masih menunjukkan mekanisme belum resolved (Gerindra memfavoritkan konsensus, PKS memprediksi voting). Feed Inggris Antara adalah satu-satunya sinyal segar dan hanya mengonfirmasi pitch paripurna kedua kandidat yang berusia beberapa menit, jadi skor ditahan di level 85/15 sebelumnya; blok Gerindra plus dukungan implisit Prabowo menjaga Sugiono sebagai favorit jelas, dengan upside sisa untuk Amran jika konsensus gagal dan ballot memaksa tawar-menawar lintas blok. Flag final tetap off sampai outlet melaporkan pemenang yang diumumkan.",
+      "drivers": []
+    }
   },
   {
     "t": "2026-12-11T14:43:28+07:00",
     "sug": 86,
     "amr": 14,
     "label": "LLM multi-source score #18",
-    "reasoning": "Still no source announces a winner: gnews-main/sug/amran remain procedural (Prabowo 'seeks coalition consensus', Sugiono 'seen as front runner' while officially neutral, Amran's economic-vision and agricultural-transformation pitches) and gnews-vote only frames mechanism (Gerindra favouring consensus, PKS predicting a vote). Antara's English feed still shows both candidates' plenary speeches minutes old, and the angle set stays background on Gibran's resignation, so nothing decisive moves. I hold at 86/14, leaning marginally to Sugiono on Gerindra's unified bloc plus front-runner framing, with the residual risk being a consensus breakdown forcing a ballot where non-party Amran could draw cross-bench support."
+    "reasoning": "Still no source announces a winner: gnews-main/sug/amran remain procedural (Prabowo 'seeks coalition consensus', Sugiono 'seen as front runner' while officially neutral, Amran's economic-vision and agricultural-transformation pitches) and gnews-vote only frames mechanism (Gerindra favouring consensus, PKS predicting a vote). Antara's English feed still shows both candidates' plenary speeches minutes old, and the angle set stays background on Gibran's resignation, so nothing decisive moves. I hold at 86/14, leaning marginally to Sugiono on Gerindra's unified bloc plus front-runner framing, with the residual risk being a consensus breakdown forcing a ballot where non-party Amran could draw cross-bench support.",
+    "id": {
+      "reasoning": "Masih belum ada sumber yang mengumumkan pemenang: gnews-main/sug/amran tetap prosedural (Prabowo 'seeks coalition consensus', Sugiono 'seen as front runner' sementara resmi netral, pitch visi ekonomi dan transformasi pertanian Amran) dan gnews-vote hanya membingkai mekanisme (Gerindra memfavoritkan konsensus, PKS memprediksi voting). Feed Inggris Antara masih menampilkan pidato paripurna kedua kandidat yang berusia beberapa menit, dan set angle tetap latar soal pengunduran diri Gibran, jadi tidak ada yang menentukan bergerak. Saya menahan di 86/14, mildly condong ke Sugiono berkat blok Gerindra yang bersatu plus framing front-runner, dengan risiko sisa berupa keruntuhan konsensus yang memaksa ballot tempat Amran non-partai bisa menarik dukungan lintas bangku.",
+      "drivers": []
+    }
   },
   {
     "t": "2026-12-11T14:54:00+07:00",
     "sug": 85,
     "amr": 15,
     "label": "LLM multi-source score #19",
-    "reasoning": "Still no source announces a result: gnews-main/sug/amran/angle remain procedural (Prabowo 'seeks coalition consensus', Sugiono 'front runner' but officially neutral, 'both picks are top choices', Amran's economic-vision and agricultural-transformation speeches), and Antara's live English feed shows both candidates' plenary remarks only ~1 hour old with the session still running. Gerindra's push for consensus rather than voting, plus Sugiono's party-bloc and Prabowo-heritage advantage, keeps him the clear favourite; the ABC 'spare tyre' framing and PDI-P/PKS procedural friction argue against a runaway consensus but not against Sugiono specifically. Hold at 85/15 until an MPR announcement or tally appears."
+    "reasoning": "Still no source announces a result: gnews-main/sug/amran/angle remain procedural (Prabowo 'seeks coalition consensus', Sugiono 'front runner' but officially neutral, 'both picks are top choices', Amran's economic-vision and agricultural-transformation speeches), and Antara's live English feed shows both candidates' plenary remarks only ~1 hour old with the session still running. Gerindra's push for consensus rather than voting, plus Sugiono's party-bloc and Prabowo-heritage advantage, keeps him the clear favourite; the ABC 'spare tyre' framing and PDI-P/PKS procedural friction argue against a runaway consensus but not against Sugiono specifically. Hold at 85/15 until an MPR announcement or tally appears.",
+    "id": {
+      "reasoning": "Masih belum ada sumber yang mengumumkan hasil: gnews-main/sug/amran/angle tetap prosedural (Prabowo 'seeks coalition consensus', Sugiono 'front runner' tapi resmi netral, 'both picks are top choices', pidato visi ekonomi dan transformasi pertanian Amran), dan feed Inggris Antara yang live menunjukkan pernyataan paripurna kedua kandidat berusia ~1 jam dengan sidang masih berjalan. Dorongan Gerindra ke konsensus alih-alih voting, plus keunggulan blok partai dan warisan Prabowo pada Sugiono, menjaganya sebagai favorit jelas; framing 'spare tyre' dari ABC dan friksi prosedural PDI-P/PKS melawan konsensus yang mulus tapi tidak melawan Sugiono secara spesifik. Tahan di 85/15 sampai ada pengumuman MPR atau hasil perhitungan suara.",
+      "drivers": []
+    }
   },
   {
     "t": "2026-12-11T15:04:55+07:00",
     "sug": 85,
     "amr": 15,
     "label": "LLM multi-source score #20",
-    "reasoning": "No source announces a winner yet: gnews-main/sug/amran/angle remain procedural (Prabowo 'seeks coalition consensus', Sugiono 'seen as front runner' while officially neutral, Amran's economic-vision and agricultural-transformation speeches), and the Antara live feed still shows the plenary running with both candidates' remarks minutes old, so the score is held at 85/15 rather than moved. Gerindra's preference for consensus-over-voting and the 'spare tyre' framing of the office keep Sugiono favoured, while PKS's prediction that voting will be needed and PDI-P's insistence on a two-round vote rule are the main upside for Amran. The antara/abc/tempo/straits fetches are noise or boilerplate, and the Google News RSS is rate-limited, so no incremental signal justifies a shift from the prior 85/15."
+    "reasoning": "No source announces a winner yet: gnews-main/sug/amran/angle remain procedural (Prabowo 'seeks coalition consensus', Sugiono 'seen as front runner' while officially neutral, Amran's economic-vision and agricultural-transformation speeches), and the Antara live feed still shows the plenary running with both candidates' remarks minutes old, so the score is held at 85/15 rather than moved. Gerindra's preference for consensus-over-voting and the 'spare tyre' framing of the office keep Sugiono favoured, while PKS's prediction that voting will be needed and PDI-P's insistence on a two-round vote rule are the main upside for Amran. The antara/abc/tempo/straits fetches are noise or boilerplate, and the Google News RSS is rate-limited, so no incremental signal justifies a shift from the prior 85/15.",
+    "id": {
+      "reasoning": "Belum ada sumber yang mengumumkan pemenang: gnews-main/sug/amran/angle tetap prosedural (Prabowo 'seeks coalition consensus', Sugiono 'seen as front runner' sementara resmi netral, pidato visi ekonomi dan transformasi pertanian Amran), dan feed live Antara masih menampilkan paripurna berjalan dengan pernyataan kedua kandidat berusia beberapa menit, jadi skor ditahan di 85/15 alih-alih digerakkan. Preferensi Gerindra pada konsensus-daripada-voting dan framing office sebagai 'spare tyre' menjaga Sugiono diunggulkan, sementara prediksi PKS bahwa voting akan diperlukan dan insistensi PDI-P pada aturan dua putaran adalah upside utama bagi Amran. Fetch antara/abc/tempo/straits adalah kebisingan atau boilerplate, dan Google News RSS kena rate-limit, jadi tidak ada sinyal inkremental yang membenarkan pergeseran dari 85/15 sebelumnya.",
+      "drivers": []
+    }
   },
   {
     "t": "2026-12-11T15:06:06+07:00",
@@ -157,7 +241,16 @@
       "Antara live feed still shows only plenary speeches ('Sugiono says Prabowo boosted Indonesia's global standing', 'Amran highlights agricultural transformation') with no declared winner",
       "'Spare tyre' framing (ABC) and 'Prabowo officially neutral' (Asia News Network) keep Prabowo-endorsement leverage for Sugiono as the dominant structural factor"
     ],
-    "reasoning": "No source has announced a result, so this stays a pre-decision update rather than a final call. The main mover is the Jakarta Post/The Star 'Amran gains favour as Sugiono courts coalition support' angle, which nudges Amran from ~15% to ~17% by suggesting coalition math is not fully locked behind Sugiono. Gerindra's preference for consensus over voting, plus PKS's prediction of a ballot and PDI-P's procedural reading, adds tail risk to a contested outcome, while Sugiono's front-runner status and Prabowo linkage keep him dominant."
+    "reasoning": "No source has announced a result, so this stays a pre-decision update rather than a final call. The main mover is the Jakarta Post/The Star 'Amran gains favour as Sugiono courts coalition support' angle, which nudges Amran from ~15% to ~17% by suggesting coalition math is not fully locked behind Sugiono. Gerindra's preference for consensus over voting, plus PKS's prediction of a ballot and PDI-P's procedural reading, adds tail risk to a contested outcome, while Sugiono's front-runner status and Prabowo linkage keep him dominant.",
+    "id": {
+      "reasoning": "Belum ada sumber yang mengumumkan hasil, jadi ini tetap update pra-keputusan alih-alih panggilan final. Penggerak utamanya adalah angle 'Amran gains favour as Sugiono courts coalition support' dari Jakarta Post/The Star, yang menggeser Amran dari ~15% ke ~17% dengan mengisyaratkan matematika koalisi belum terkunci penuh di belakang Sugiono. Preferensi Gerindra pada konsensus daripada voting, plus prediksi PKS soal ballot dan pembacaan prosedural PDI-P, menambah tail risk pada hasil yang diperdebatkan, sementara status front-runner Sugiono dan kaitannya dengan Prabowo menjaganya tetap dominan.",
+      "drivers": [
+        "gnews-angle: 'Amran gains favour as Sugiono courts coalition support' (Jakarta Post / The Star) — headline pertama yang membingkai Amran sebagai yang naik, bukan yang tertinggal",
+        "Ketidakpastian mekanisme masih ada: Gerindra mendorong musyawarah/konsensus sementara PKS memprediksi voting dan PDI-P bilang konsensus hanya berlaku setelah dua ballot gagal (gnews-vote), menjaga hasil yang diperdebatkan tetap hidup",
+        "Feed live Antara masih hanya menampilkan pidato paripurna ('Sugiono says Prabowo boosted Indonesia's global standing', 'Amran highlights agricultural transformation') tanpa pemenang yang diumumkan",
+        "Framing 'spare tyre' (ABC) dan 'Prabowo officially neutral' (Asia News Network) menjaga leverage dukungan Prabowo untuk Sugiono sebagai faktor struktural dominan"
+      ]
+    }
   },
   {
     "t": "2026-12-11T15:06:52+07:00",
@@ -169,7 +262,15 @@
       "Antara live English feed still shows both plenary speeches minutes old and gnews-angle procedural (715 of ~1,000 members present) — no winner announced",
       "No new Amran-specific signal since score #21; 'spare tyre'/Prabowo-neutrality framing unchanged"
     ],
-    "reasoning": "All sources remain procedural: Prabowo is still 'seeking coalition consensus', Sugiono is 'seen as front runner' while officially neutral, and Amran's items are campaign-speech coverage (economic vision, agricultural transformation). The Gerindra MPR faction's full endorsement plus a 715-member quorum keeps Sugiono as the plurality pick, but the absence of any announced result and the 'spare tyre'/pragmatic-consensus framing means Amran retains a real minority path. Score nudged back from 83/17 to 84/16 on the Gerindra endorsement signal; not final until a source announces the winner."
+    "reasoning": "All sources remain procedural: Prabowo is still 'seeking coalition consensus', Sugiono is 'seen as front runner' while officially neutral, and Amran's items are campaign-speech coverage (economic vision, agricultural transformation). The Gerindra MPR faction's full endorsement plus a 715-member quorum keeps Sugiono as the plurality pick, but the absence of any announced result and the 'spare tyre'/pragmatic-consensus framing means Amran retains a real minority path. Score nudged back from 83/17 to 84/16 on the Gerindra endorsement signal; not final until a source announces the winner.",
+    "id": {
+      "reasoning": "Semua sumber tetap prosedural: Prabowo masih 'seeking coalition consensus', Sugiono 'seen as front runner' sementara resmi netral, dan item Amran adalah liputan pidato kampanye (visi ekonomi, transformasi pertanian). Dukungan penuh fraksi Gerindra di MPR plus kuorum 715 anggota menjaga Sugiono sebagai pilihan pluralitas, tapi absennya hasil yang diumumkan dan framing 'spare tyre'/konsensus-pragmatis berarti Amran masih punya jalur minoritas nyata. Skor digeser kembali dari 83/17 ke 84/16 atas sinyal dukungan Gerindra; belum final sampai ada sumber mengumumkan pemenang.",
+      "drivers": [
+        "Fraksi Gerindra MPR 'Dukungan Penuh' untuk Sugiono (investor.id) menjaga keunggulan berbasis koalisi tetap utuh",
+        "Feed Inggris Antara yang live masih menampilkan pidato paripurna kedua kandidat berusia beberapa menit dan gnews-angle prosedural (715 dari ~1.000 anggota hadir) — tidak ada pemenang yang diumumkan",
+        "Tidak ada sinyal spesifik Amran baru sejak skor #21; framing 'spare tyre'/netralitas Prabowo tidak berubah"
+      ]
+    }
   },
   {
     "t": "2026-12-11T15:17:50+07:00",
@@ -182,6 +283,15 @@
       "ABC: 'Indonesia's new VP likened to spare tyre in Subianto government' — retrospective framing already assumes the winner is sworn/selected",
       "Gibran-resignation context items (Kompas/Malay Mail) now closed out with an outcome, ending the procedural 'consensus vs voting' uncertainty"
     ],
-    "reasoning": "Scores #15-22 held Sugiono near 84-86% purely because every source was still procedural (Prabowo 'seeks coalition consensus', Sugiono 'front runner but officially neutral'). That premise is now broken: two independent wires (SCMP breaking, Reuters via Yahoo) explicitly report the MPR plenary picked the agriculture minister, Amran, and ABC's 'spare tyre' piece is written post-selection. Since the plenary is a single decisive session with no runoff ambiguity, I treat the announcement as near-conclusive and flip to Amran 94 / Sugiono 6, reserving a few points for the possibility that the SCMP/Yahoo headlines refer to a first-ballot consensus endorsement later confirmed differently."
+    "reasoning": "Scores #15-22 held Sugiono near 84-86% purely because every source was still procedural (Prabowo 'seeks coalition consensus', Sugiono 'front runner but officially neutral'). That premise is now broken: two independent wires (SCMP breaking, Reuters via Yahoo) explicitly report the MPR plenary picked the agriculture minister, Amran, and ABC's 'spare tyre' piece is written post-selection. Since the plenary is a single decisive session with no runoff ambiguity, I treat the announcement as near-conclusive and flip to Amran 94 / Sugiono 6, reserving a few points for the possibility that the SCMP/Yahoo headlines refer to a first-ballot consensus endorsement later confirmed differently.",
+    "id": {
+      "reasoning": "Skor #15-22 menahan Sugiono di sekitar 84-86% murni karena semua sumber masih prosedural (Prabowo 'seeks coalition consensus', Sugiono 'front runner tapi resmi netral'). Premis itu kini pecah: dua wire independen (SCMP breaking, Reuters via Yahoo) secara eksplisit melaporkan paripurna MPR memilih menteri pertanian, Amran, dan tulisan 'spare tyre' ABC sudah ditulis setelah pemilihan. Karena paripurna adalah satu sidang menentukan tanpa ambiguitas runoff, saya memperlakukan pengumuman itu sebagai hampir final dan membalik ke Amran 94 / Sugiono 6, menyisakan beberapa poin untuk kemungkinan bahwa headline SCMP/Yahoo merujuk pada dukungan konsensus putaran pertama yang kemudian dikonfirmasi berbeda.",
+      "drivers": [
+        "SCMP breaking: 'Indonesia picks Prabowo ally Amran as new VP amid power reconfiguration' — sumber pertama yang mengumumkan hasil sebenarnya",
+        "Wire Yahoo/Reuters: 'Indonesia parliament picks agriculture minister as new VP' mengonfirmasi Amran Sulaiman sebagai pemenang",
+        "ABC: 'Indonesia's new VP likened to spare tyre in Subianto government' — framing retrospektif yang sudah mengandaikan pemenang telah terpilih/dilantik",
+        "Item konteks pengunduran diri Gibran (Kompas/Malay Mail) kini tertutup dengan hasil, mengakhiri ketidakpastian prosedural 'konsensus vs voting'"
+      ]
+    }
   }
 ]
