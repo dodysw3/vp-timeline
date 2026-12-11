@@ -175,6 +175,7 @@ function render(){
   $('c-s').textContent=last.sug+'%';$('c-a').textContent=last.amr+'%';
   $('f-s').style.width=last.sug+'%';$('f-a').style.width=last.amr+'%';
   if(!window.FINAL)$('cb-status').textContent=last.sug>=last.amr?'Sugiono projected':'Amran projected';
+  if(!window.FINAL&&/FINAL/.test(String(last.label||'')))markFinal(last.sug>last.amr?'Amran':'Sugiono');
   // drivers above chart
   const diff=last.sug-prev.sug;
   const dr=last.drivers||[];
@@ -195,14 +196,13 @@ function render(){
   $('chips').innerHTML=DATA.map((d,i)=>'<button class="chip '+(d.sug>=d.amr?'lead-s':'lead-a')+'" onclick="openM('+i+')">'+fmt(d.t)+'</button>').join('');
 }
 fetch('data.json?t='+Date.now()).then(r=>r.json()).then(d=>{DATA=d;render();});
-fetch('final.json?t='+Date.now()).then(r=>r.json()).then(f=>{
-  if(f&&f.final){
-    window.FINAL=true;
-    $('finalbar').style.display='block';
-    $('livebadge').innerHTML='<span class="dot" style="background:#22c55e;animation:none"></span>FINAL · Decided 11 Dec 2026';
-    $('cb-status').textContent='DECIDED · '+(f.winner==='Amran'?'Amran Sulaiman':'Sugiono')+' elected Vice President';
-  }
-}).catch(()=>{});
+function markFinal(w){
+  window.FINAL=true;
+  $('finalbar').style.display='block';
+  $('livebadge').innerHTML='<span class="dot" style="background:#22c55e;animation:none"></span>FINAL · Decided 11 Dec 2026';
+  $('cb-status').textContent='DECIDED · '+(w==='Amran'?'Amran Sulaiman':'Sugiono')+' elected Vice President';
+}
+fetch('final.json?t='+Date.now()).then(r=>r.json()).then(f=>{ if(f&&f.final)markFinal(f.winner); }).catch(()=>{});
 fetch('worldmodel.json?t='+Date.now()).then(r=>r.json()).then(w=>{
   $('wm').innerHTML='<div class="pmt">updated '+fmt(w.updated)+'</div>'+
     '<div class="pmr" style="color:#d1d5db">'+w.summary+'</div>'+
