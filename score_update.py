@@ -154,6 +154,10 @@ def main():
     sha=subprocess.run(["gh","api",f"repos/{REPO}/contents/data.json","--jq",".sha"],capture_output=True,text=True).stdout.strip()
     import base64; b64=base64.b64encode(open("data.json","rb").read()).decode()
     subprocess.run(["gh","api","-X","PUT",f"repos/{REPO}/contents/data.json","-f",f"message={'FINAL' if final else 'llm score'} {ts}","-f",f"content={b64}","-f",f"sha={sha}"],capture_output=True,text=True)
+    fsha=subprocess.run(["gh","api",f"repos/{REPO}/contents/final.json","--jq",".sha"],capture_output=True,text=True).stdout.strip()
+    fb64=base64.b64encode(open("final.json","rb").read()).decode()
+    if fsha: subprocess.run(["gh","api","-X","PUT",f"repos/{REPO}/contents/final.json","-f",f"message=final {ts}","-f",f"content={fb64}","-f",f"sha={fsha}"],capture_output=True,text=True)
+    else: subprocess.run(["gh","api","-X","PUT",f"repos/{REPO}/contents/final.json","-f",f"message=final {ts}","-f",f"content={fb64}"],capture_output=True,text=True)
     print(f"{'FINAL '+str(winner) if final else 'score'}: prev={prev['sug']}/{prev['amr']} -> {sug}/{amr}; sources={len(sources)}; news={list(allnews)}; final={final}")
 
 if __name__=="__main__":
