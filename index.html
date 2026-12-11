@@ -143,6 +143,11 @@
     <h2>World-model update · how Indonesia actually decides</h2>
     <div id="wm"></div>
   </div>
+
+  <div class="card" style="margin-top:16px" id="thcard">
+    <h2>Theory · Consensus-Deference Game</h2>
+    <div id="th"></div>
+  </div>
 </div>
 
 <div class="modal" id="modal"><div class="box">
@@ -198,6 +203,15 @@ fetch('worldmodel.json?t='+Date.now()).then(r=>r.json()).then(w=>{
     '<div class="pmr" style="color:#d1d5db">'+w.summary+'</div>'+
     '<div class="pmr" style="color:#d1d5db"><b>World model:</b> '+w.world_model+'</div>'+
     '<ul>'+w.lessons.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
+}).catch(()=>{});
+fetch('theory.json?t='+Date.now()).then(r=>r.json()).then(t=>{
+  $('th').innerHTML='<div class="pmr" style="color:#d1d5db"><b>'+t.name+'</b> · '+t.family+'</div>'+
+    '<div class="pmr"><b>Players:</b> '+t.players.join(', ')+'</div>'+
+    '<div class="pmr"><b>Mechanism:</b> '+t.mechanism.join(' → ')+'</div>'+
+    '<div class="pmr"><b>Solution:</b> '+t.solution_concept+'</div>'+
+    '<div class="pmr"><b>Deference rule:</b> '+t.deference_rule+'</div>'+
+    '<div class="pmr"><b>Prediction:</b> '+t.prediction_formula+'</div>'+
+    '<div class="pmr"><b>Generalises to:</b> '+t.generalization.join(', ')+'</div>';
 }).catch(()=>{});
 </script>
 </body>
