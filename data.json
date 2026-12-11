@@ -1,0 +1,23 @@
+[
+  {
+    "t": "2026-12-11T10:30:00+07:00",
+    "sug": 67,
+    "amr": 33,
+    "label": "Baseline prediction (pre-session)",
+    "reasoning": "Sugiono is the declared front-runner (AP). Support map: Gerindra, NasDem, PAN and likely PDIP lean Sugiono; only Golkar formally backed Amran (after leaning Sugiono); Demokrat/PKS undecided; DPD split. Mechanism is consensus-first, then vote, then presidential tiebreak. Gerindra's explicit warning that the VP must not become a 2029 rival fits the loyalist profile, not an independent businessman. Amran's case: rice-self-sufficiency record, capital for populist programs, Golkar endorsement, non-partisan/outer-Java balance. Net: Sugiono favored but genuinely close."
+  },
+  {
+    "t": "2026-12-11T11:18:00+07:00",
+    "sug": 77,
+    "amr": 23,
+    "label": "Updated after full support-map + seat arithmetic",
+    "reasoning": "Arithmetic is decisively Sugiono's: Gerindra(86)+NasDem(68)+PKB(68)+PAN(48)+PKS(53)=324 without PDIP; +PDIP(110)=434 of 580 DPR seats, well past the 367 majority. Amran's ceiling is Golkar(102)+Demokrat(44)+a DPD slice and needs cross-bloc defections. Straits Times: 'signs of Sugiono being elected are increasingly clear'; Gerindra MPR chair wants a VP who understands Prabowo's style; NasDem sec-gen says all seven coalition sec-gens are 'of one mind' for Sugiono; Wawan Mas'udi: 'Prabowo seems to be leaning more towards Sugiono.' Practical logic: picking Sugiono keeps Amran as agri minister ('finding a new minister is harder than finding a VP'). Golkar's flip reads as leverage, not conviction. Confidence raised to ~75-80%."
+  },
+  {
+    "t": "2026-12-11T11:22:00+07:00",
+    "sug": 82,
+    "amr": 18,
+    "label": "Orang-dalam (insider) call",
+    "reasoning": "Hearing the rooms, not the press releases. Prabowo (the end user) wants an extension of himself, not a second power center -> Sugiono. Gerindra war-room is publicly all-in for Sugiono; the strongmen (Dasco, Muzani) have a flicker preferring non-party Amran but it's subordinate to Prabowo's word. Megawati/PDIP effectively backs Sugiono for stability after the Gibran implosion. Golkar's Amran flip is bargaining (portfolio / 2029 slot), not conviction. SBY/Demokrat go with consensus. DPD gives Amran regional votes but can't stop a 434-vote bloc. Tiebreak picks the loyalist. One failure mode (~15-20%): Prabowo changes his mind at the altar and steers to Amran for public optics. Verdict: Sugiono ~80-85%."
+  }
+]
