@@ -198,5 +198,20 @@
       "Treated Sugiono's plenary performance and 85% peak as evidence of momentum, when the same profile (statesmanlike, willing to defer) made him the acceptable concession candidate — Andre Rosiade's 'Sugiono bersikap negarawan persilakan Amran jadi Wapres' is the pivot line and it arrived before the final tick."
     ],
     "reasoning": "The model correctly sized the seat map but asked the wrong question: it estimated who was popular among observers rather than who the coalition majority had already agreed to put forward. Every decisive signal was procedural and public — Gerindra advertising consensus over voting, Prabowo seeking coalition consensus while declaring neutrality, the 'power reconfiguration' framing — and all of it was scored as background rather than as a settled decision being announced. Because musyawarah mufakat skips the ballot entirely, the 85% favourite had no causal claim on the outcome; the winner was whoever the majority's closed session nominated, and Sugiono's own statesmanlike deference converted his front-runner status into the reason he was acceptable as the non-chooser. The flat 83-86% band for an hour shows the pipeline was recycling the same press framing instead of detecting that the decision node had already passed."
+  },
+  {
+    "t": "2026-12-11T15:42:08+07:00",
+    "sug": 8,
+    "amr": 92,
+    "label": "post-mortem #25",
+    "drivers": [
+      "Treated 'Prabowo officially neutral' and 'both picks are top choices' as genuine neutrality, when in MPR practice deliberate non-alignment plus 'seeking coalition consensus' is the cover story for a deal already struck; neutrality should have been read as a strong prior for the less-threatening candidate.",
+      "Anchored on the journalistic frame ('Sugiono seen as front runner') instead of the mechanism; the front-runner label was a media prior, not a vote count, and carried no information about musyawarah.",
+      "No branch for withdrawal/deferral: with only two names submitted, musyawarah mufakat is winner-take-all and one candidate stepping aside ends the race. We modelled a horse race, not a handover, so the highest-probability path (Sugiono yields) had zero mass.",
+      "Seat arithmetic was applied to a process that never counts seats. Under consensus the plenary ratifies unanimously, so DPR/DPD arithmetic was inert; the binding variable was elite agreement in the closed joint session, which we never estimated.",
+      "Misread Gerindra's posture. Gerindra said the session 'can start with consensus, not voting' and Andre Rosiade framed Sugiono as 'bersikap negarawan' inviting Amran — that is the pre-arranged handover being narrated as virtue, and it should have collapsed Sugiono's probability immediately.",
+      "Read the PKS 'it will end in voting' line as evidence of contest, when it was really the losing side's fallback positioning; disagreement between parties about mechanism signalled that consensus was being manufactured, not that the race was open."
+    ],
+    "reasoning": "The core mistake was modelling a vote instead of a consensus. We spent the whole window estimating seat-based support for Sugiono at a flat 84-86%, while the actual decision variable — whether the closed joint session would ratify a mufakat deal, and who would defer — was never estimated at all. Every signal that mattered pointed to Amran and was read as noise or as neutrality: Gerindra's 'consensus, not voting', Rosiade's 'Sugiono shows statesmanship', Prabowo's deliberate non-alignment and coalition-consensus tour, and the press framing of Amran as a loyal 'spare tyre' for a president fending off rivals. Because only two names were submitted, a single deferral resolved the race, but our state space had no withdrawal branch, so the modal outcome carried zero probability until the 15:17 correction. Compounding it, ingest lag meant the 15:04 and 15:06 updates were computed on news that predated the ~15:00 decision, so the model confidently reported a stale world."
   }
 ]
