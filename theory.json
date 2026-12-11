@@ -1,0 +1,15 @@
+{
+  "name": "Consensus-Deference Game (CDG)",
+  "family": "cooperative bargaining + signalling game; generalises (and replaces) simple voting/seat-count models for mufakat bodies",
+  "players": ["patron (President)", "factions (parties + DPD groups)", "candidates C1, C2"],
+  "mechanism": [
+    "patron nominates a 2-name slate from his cabinet",
+    "closed joint session (rapat gabungan) bargains over a consensus pair",
+    "a candidate may make a deference move ('mempersilakan')",
+    "plenary ratifies unanimously by musyawarah mufakat (no opposition)"
+  ],
+  "solution_concept": "Nash bargaining over feasible consensus pairs; disagreement point = revote/runoff (costly for patron). The agreed candidate maximises joint surplus = coalition stability + patron loyalty.",
+  "deference_rule": "a candidate defers when reputational gain (patron favour, coalition stability, repeated-game reputation) exceeds the discounted value of office: defer iff r > delta * V(office).",
+  "prediction_formula": "P(c) = softmax( b1*faction_support(c) + b2*patron_pref(c) + b3*deference(c) + b4*consensus_mechanism )",
+  "generalization": ["party leadership contests", "cabinet portfolio allocation", "MPR / speaker elections", "coalition bargaining", "any mufakat (consensus) body"]
+}
