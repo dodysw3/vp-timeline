@@ -78,6 +78,12 @@
   .modal .x{cursor:pointer;border:1px solid var(--border);background:none;color:var(--text);border-radius:8px;padding:4px 10px}
   .modal .mp{font-size:13px;margin:8px 0}
   .modal .mb{white-space:pre-wrap;color:#d1d5db}
+  .pmrow{border-top:1px solid var(--border);padding:10px 0}
+  .pmrow:first-child{border-top:none}
+  .pmt{font-size:12px;font-weight:800;color:var(--accent);letter-spacing:.04em}
+  .pmrow ul{margin:6px 0 0 18px}
+  .pmrow li{margin:3px 0;color:#d1d5db}
+  .pmr{margin-top:6px;color:var(--muted);font-size:13px;white-space:pre-wrap}
   footer{color:var(--muted);font-size:12px;text-align:center;padding:24px}
 </style>
 </head>
@@ -127,6 +133,11 @@
       <div class="ind"><div class="t">Session quorum</div><div class="v">715 / 727 MPR present</div><div class="d">Majority = 367 votes</div></div>
     </div>
   </div>
+
+  <div class="card" style="margin-top:16px" id="pmcard">
+    <h2>Post-mortem · why the model was wrong (cumulative)</h2>
+    <div id="pm"></div>
+  </div>
 </div>
 
 <div class="modal" id="modal"><div class="box">
@@ -170,6 +181,11 @@ function render(){
       onClick:(e,els)=>{if(els.length)openM(els[0].index);}}});
   // date chips (reasoning hidden until clicked)
   $('chips').innerHTML=DATA.map((d,i)=>'<button class="chip '+(d.sug>=d.amr?'lead-s':'lead-a')+'" onclick="openM('+i+')">'+fmt(d.t)+'</button>').join('');
+  // visible cumulative post-mortem (newest first)
+  const pm=DATA.filter(e=>String(e.label||'').startsWith('post-mortem')).slice().reverse();
+  $('pm').innerHTML=pm.map(e=>'<div class="pmrow"><div class="pmt">'+fmt(e.t)+' · '+e.label+'</div>'+
+    (e.drivers&&e.drivers.length?'<ul>'+e.drivers.map(x=>'<li>'+x+'</li>').join('')+'</ul>':'')+
+    (e.reasoning?'<div class="pmr">'+e.reasoning+'</div>':'')+'</div>').join('')||'<div class="none">none yet</div>';
 }
 fetch('data.json?t='+Date.now()).then(r=>r.json()).then(d=>{DATA=d;render();});
 </script>
