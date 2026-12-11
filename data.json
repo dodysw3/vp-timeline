@@ -26,5 +26,12 @@
     "amr": 14,
     "label": "LLM read-and-score #9",
     "reasoning": "The MPR speaker's line that the new VP 'must ensure success of Prabowo's programs' and the repeated 'Sugiono front runner' framing keep the Gerindra-anchored bloc aligned with Sugiono, holding the seat arithmetic (324-434 of 580) as decisive. The only counter-signal is 'Prabowo seeks coalition consensus,' which hints at a possible cross-bloc compromise and gives Amran a small tail, plus Amran's own MPR speech and dedication pledge show he is still actively courting non-Gerindra seats. Net effect is a one-point trim from 87/13 rather than a directional change; no new decisive information in the closed-door consultation."
+  },
+  {
+    "t": "2026-12-11T12:52:43+07:00",
+    "sug": 88,
+    "amr": 12,
+    "label": "LLM read-and-score #4",
+    "reasoning": "All ten headlines remain pre- or in-session framing ('to elect new VP on Friday', 'seeks coalition consensus ahead of', 'front runner', Amran's MPR speech and red-tie arrival) with no result announcement, so the race is not yet final. The seat arithmetic still dominates: Gerindra+NasDem+PKB+PAN+PKS = 324 and up to 434 with PDIP against a 367 threshold, while Amran's ceiling is Golkar+Demokrat plus a partial DPD sliver. The MPR speaker's 'must ensure success of Prabowo's programs' line and Prabowo's deliberately neutral-but-consensus-seeking posture keep the Gerindra-anchored bloc locked on Sugiono, so I nudge from 86 to 88 and treat Amran as a tail risk dependent on Golkar/Demokrat discipline and a DPD upset."
   }
 ]
