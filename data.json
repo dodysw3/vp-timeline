@@ -170,5 +170,18 @@
       "No new Amran-specific signal since score #21; 'spare tyre'/Prabowo-neutrality framing unchanged"
     ],
     "reasoning": "All sources remain procedural: Prabowo is still 'seeking coalition consensus', Sugiono is 'seen as front runner' while officially neutral, and Amran's items are campaign-speech coverage (economic vision, agricultural transformation). The Gerindra MPR faction's full endorsement plus a 715-member quorum keeps Sugiono as the plurality pick, but the absence of any announced result and the 'spare tyre'/pragmatic-consensus framing means Amran retains a real minority path. Score nudged back from 83/17 to 84/16 on the Gerindra endorsement signal; not final until a source announces the winner."
+  },
+  {
+    "t": "2026-12-11T15:17:50+07:00",
+    "sug": 6,
+    "amr": 94,
+    "label": "FINAL DECISION",
+    "drivers": [
+      "SCMP breaking: 'Indonesia picks Prabowo ally Amran as new VP amid power reconfiguration' — first source to announce an actual result",
+      "Yahoo/Reuters wire: 'Indonesia parliament picks agriculture minister as new VP' confirms Amran Sulaiman as winner",
+      "ABC: 'Indonesia's new VP likened to spare tyre in Subianto government' — retrospective framing already assumes the winner is sworn/selected",
+      "Gibran-resignation context items (Kompas/Malay Mail) now closed out with an outcome, ending the procedural 'consensus vs voting' uncertainty"
+    ],
+    "reasoning": "Scores #15-22 held Sugiono near 84-86% purely because every source was still procedural (Prabowo 'seeks coalition consensus', Sugiono 'front runner but officially neutral'). That premise is now broken: two independent wires (SCMP breaking, Reuters via Yahoo) explicitly report the MPR plenary picked the agriculture minister, Amran, and ABC's 'spare tyre' piece is written post-selection. Since the plenary is a single decisive session with no runoff ambiguity, I treat the announcement as near-conclusive and flip to Amran 94 / Sugiono 6, reserving a few points for the possibility that the SCMP/Yahoo headlines refer to a first-ballot consensus endorsement later confirmed differently."
   }
 ]
