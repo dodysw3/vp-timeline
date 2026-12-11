@@ -47,5 +47,12 @@
     "amr": 11,
     "label": "LLM multi-source score #6",
     "reasoning": "No source announces a result: google-news items are still procedural (Prabowo 'seeks coalition consensus', MPR speaker on 'harmony', former leaders invited, Sugiono 'seen as front runner' with Prabowo officially neutral, Amran's MPR speech), and the antara feed adds only one campaign item (Amran as candidate number one on food/energy sovereignty) plus unrelated economy/police stories. Tempo and Straits returned only page navigation, ABC is Australian news, and there is no reddit/x sentiment signal, so nothing displaces the Gerindra-anchored arithmetic (Gerindra+NasDem+PKB+PAN+PKS = 324 without PDIP). I hold the score near the prior 88 and nudge one point on the persistent front-runner framing, with the race still open pending the plenary vote."
+  },
+  {
+    "t": "2026-12-11T12:57:05+07:00",
+    "sug": 85,
+    "amr": 15,
+    "label": "LLM multi-source score #7",
+    "reasoning": "No source yet announces a result: gnews items remain procedural (Prabowo 'seeks coalition consensus', MPR speaker on 'harmony', former leaders invited, 'Amran, Sugiono arrive at MPR for Friday VP vote plenary'), and antara/abc/tempo/straits carry no verdict, so the final flag stays off. The one genuinely new signal is Kompas' 'PAN Shifts Support to Amran Sulaiman... Following Prabowo's Direction', which cuts against the Gerindra-anchored arithmetic and trims Sugiono from ~89 to 85; Gerindra's push for consensus and PKS' voting forecast are mechanism noise, not candidate movement. Seat math still favours Sugiono (Gerindra+PKB+NasDem base plus possible PDIP/Demokrat), and the 'spare tyre' framing keeps the office subordinate to Prabowo, which suits his protégé."
   }
 ]
