@@ -183,5 +183,20 @@
       "Gibran-resignation context items (Kompas/Malay Mail) now closed out with an outcome, ending the procedural 'consensus vs voting' uncertainty"
     ],
     "reasoning": "Scores #15-22 held Sugiono near 84-86% purely because every source was still procedural (Prabowo 'seeks coalition consensus', Sugiono 'front runner but officially neutral'). That premise is now broken: two independent wires (SCMP breaking, Reuters via Yahoo) explicitly report the MPR plenary picked the agriculture minister, Amran, and ABC's 'spare tyre' piece is written post-selection. Since the plenary is a single decisive session with no runoff ambiguity, I treat the announcement as near-conclusive and flip to Amran 94 / Sugiono 6, reserving a few points for the possibility that the SCMP/Yahoo headlines refer to a first-ballot consensus endorsement later confirmed differently."
+  },
+  {
+    "t": "2026-12-11T15:39:49+07:00",
+    "sug": 82,
+    "amr": 18,
+    "label": "post-mortem #24",
+    "drivers": [
+      "Anchored on media consensus ('Sugiono seen as front runner', Asia News Network/Reuters) instead of process mechanics: in an MPR seat election the front-runner label is descriptive of press framing, not of the coalition's closed-room choice.",
+      "Weighted seat arithmetic as a static majority map and never asked WHO the majority's nominee was. Gerindra+coalition partners held the majority, so the real question was Prabowo's pick, not the vote split; once consensus is available the arithmetic collapses to one man's decision.",
+      "Under-weighted the procedural tells: Gerindra saying the session 'can start with consensus, not voting', and 'Prabowo seeks coalition consensus ahead of MPR' — both are pre-decisions being advertised, not uncertainty. The model read them as neutral process noise.",
+      "Mis-read Prabowo's 'officially neutral on winner' as a lack of signal. In this system public neutrality by the party chair is the strongest tell that the outcome was already settled in the joint session.",
+      "Missed the incentive/role definition shift: SCMP's 'power reconfiguration' and ABC's 'spare tyre' framing meant the VP post was being recast as a loyal, non-rival technocrat. Amran (agriculture minister, Prabowo ally) fit that; Sugiono (career diplomat, independent base, 2029 possibility) was the structural risk to be avoided.",
+      "Treated Sugiono's plenary performance and 85% peak as evidence of momentum, when the same profile (statesmanlike, willing to defer) made him the acceptable concession candidate — Andre Rosiade's 'Sugiono bersikap negarawan persilakan Amran jadi Wapres' is the pivot line and it arrived before the final tick."
+    ],
+    "reasoning": "The model correctly sized the seat map but asked the wrong question: it estimated who was popular among observers rather than who the coalition majority had already agreed to put forward. Every decisive signal was procedural and public — Gerindra advertising consensus over voting, Prabowo seeking coalition consensus while declaring neutrality, the 'power reconfiguration' framing — and all of it was scored as background rather than as a settled decision being announced. Because musyawarah mufakat skips the ballot entirely, the 85% favourite had no causal claim on the outcome; the winner was whoever the majority's closed session nominated, and Sugiono's own statesmanlike deference converted his front-runner status into the reason he was acceptable as the non-chooser. The flat 83-86% band for an hour shows the pipeline was recycling the same press framing instead of detecting that the decision node had already passed."
   }
 ]
