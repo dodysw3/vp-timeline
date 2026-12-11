@@ -1,0 +1,102 @@
+[
+  {
+    "label": "gnews-main",
+    "kind": "gnews",
+    "url": "Indonesia+vice+president+MPR"
+  },
+  {
+    "label": "gnews-sug",
+    "kind": "gnews",
+    "url": "Sugiono+vice+president"
+  },
+  {
+    "label": "gnews-amran",
+    "kind": "gnews",
+    "url": "Amran+Sulaiman+vice+president"
+  },
+  {
+    "label": "gnews-vote",
+    "kind": "gnews",
+    "url": "MPR+wapres+voting+mufakat"
+  },
+  {
+    "label": "antara",
+    "kind": "rss",
+    "url": "https://www.antaranews.com/rss/terkini.xml"
+  },
+  {
+    "label": "abc",
+    "kind": "rss",
+    "url": "https://www.abc.net.au/news/feed/51120/rss.xml"
+  },
+  {
+    "label": "tempo",
+    "kind": "jina",
+    "url": "https://www.tempo.co/tag/vice-president"
+  },
+  {
+    "label": "straits",
+    "kind": "jina",
+    "url": "https://www.straitstimes.com/asia/se-asia"
+  },
+  {
+    "label": "llm:news.google.com",
+    "kind": "jina",
+    "url": "https://news.google.com/rss/search?q=MPR%20sidang%20wapres%20Amran%20Sugiono&hl=id&gl=ID&ceid=ID:id"
+  },
+  {
+    "label": "llm:www.antaranews.com",
+    "kind": "jina",
+    "url": "https://www.antaranews.com/rss/politik"
+  },
+  {
+    "label": "llm:www.kompas.com",
+    "kind": "jina",
+    "url": "https://www.kompas.com/topic/vice-presiden"
+  },
+  {
+    "label": "llm:www.antaranews.com",
+    "kind": "jina",
+    "url": "https://www.antaranews.com/topik/wakil-presiden"
+  },
+  {
+    "label": "llm:www.antaranews.com",
+    "kind": "jina",
+    "url": "https://www.antaranews.com/tag/sidang-mpr-2026"
+  },
+  {
+    "label": "llm:www.kompas.com",
+    "kind": "jina",
+    "url": "https://www.kompas.com/topic/vice-president"
+  },
+  {
+    "label": "llm:www.antaranews.com",
+    "kind": "jina",
+    "url": "https://www.antaranews.com/terkini"
+  },
+  {
+    "label": "llm:en.antaranews.com",
+    "kind": "jina",
+    "url": "https://en.antaranews.com/news"
+  },
+  {
+    "label": "llm:www.mpri.go.id",
+    "kind": "jina",
+    "url": "https://www.mpri.go.id/berita"
+  },
+  {
+    "label": "llm:en.antaranews.com",
+    "kind": "jina",
+    "url": "https://en.antaranews.com/tag/vice-president"
+  },
+  {
+    "label": "llm:www.thejakartapost.com",
+    "kind": "jina",
+    "url": "https://www.thejakartapost.com/news/2026/12/11.html"
+  },
+  {
+    "label": "llm:www.thejakartapost.com",
+    "kind": "jina",
+    "url": "https://www.thejakartapost.com/news/rss"
+  }
+]
