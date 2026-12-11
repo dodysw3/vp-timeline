@@ -138,5 +138,12 @@
     "amr": 15,
     "label": "LLM multi-source score #19",
     "reasoning": "Still no source announces a result: gnews-main/sug/amran/angle remain procedural (Prabowo 'seeks coalition consensus', Sugiono 'front runner' but officially neutral, 'both picks are top choices', Amran's economic-vision and agricultural-transformation speeches), and Antara's live English feed shows both candidates' plenary remarks only ~1 hour old with the session still running. Gerindra's push for consensus rather than voting, plus Sugiono's party-bloc and Prabowo-heritage advantage, keeps him the clear favourite; the ABC 'spare tyre' framing and PDI-P/PKS procedural friction argue against a runaway consensus but not against Sugiono specifically. Hold at 85/15 until an MPR announcement or tally appears."
+  },
+  {
+    "t": "2026-12-11T15:04:55+07:00",
+    "sug": 85,
+    "amr": 15,
+    "label": "LLM multi-source score #20",
+    "reasoning": "No source announces a winner yet: gnews-main/sug/amran/angle remain procedural (Prabowo 'seeks coalition consensus', Sugiono 'seen as front runner' while officially neutral, Amran's economic-vision and agricultural-transformation speeches), and the Antara live feed still shows the plenary running with both candidates' remarks minutes old, so the score is held at 85/15 rather than moved. Gerindra's preference for consensus-over-voting and the 'spare tyre' framing of the office keep Sugiono favoured, while PKS's prediction that voting will be needed and PDI-P's insistence on a two-round vote rule are the main upside for Amran. The antara/abc/tempo/straits fetches are noise or boilerplate, and the Google News RSS is rate-limited, so no incremental signal justifies a shift from the prior 85/15."
   }
 ]
