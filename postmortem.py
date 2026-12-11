@@ -23,7 +23,8 @@ def main():
       "(Sugiono deferred in the closed joint session; plenary ratified unanimously).\n\n"
       "LATEST NEWS:\n"+news+"\n\nCURRENT ANALYSIS:\n"+prior_txt+"\n\n"
       "Revise and deepen the SAME analysis: own the mistake plainly, keep the full cumulative bullet list "
-      "of causes, add anything new. No hedging.\n"
+      "of causes, add anything new. MERGE near-duplicates into one sharper bullet; never repeat a point "
+      "already listed. No hedging.\n"
       "Reply with ONLY JSON:\n"
       '{"accountability":"<2-3 sentences owning the error>","lessons":["<cumulative bullet>",...],'
       '"new_insight":"<what this cycle adds>",'
