@@ -40,5 +40,12 @@
     "amr": 12,
     "label": "LLM multi-source score #5",
     "reasoning": "No source announces a result: google-news items are still procedural framing (Prabowo 'seeks coalition consensus', MPR speaker on 'harmony', former leaders invited, Amran's MPR speech), and antara/abc/tempo/straits carry no plenary outcome, so the race is not final. The seat arithmetic and Gerindra-anchored bloc alignment that drove the 86-88 band remain intact, with Amran's only formal backing (G Golkar) plus undecided Demokrat/PKS still short of 367. With no new countable signal, I hold the previous 88/12 rather than drifting."
+  },
+  {
+    "t": "2026-12-11T12:55:26+07:00",
+    "sug": 89,
+    "amr": 11,
+    "label": "LLM multi-source score #6",
+    "reasoning": "No source announces a result: google-news items are still procedural (Prabowo 'seeks coalition consensus', MPR speaker on 'harmony', former leaders invited, Sugiono 'seen as front runner' with Prabowo officially neutral, Amran's MPR speech), and the antara feed adds only one campaign item (Amran as candidate number one on food/energy sovereignty) plus unrelated economy/police stories. Tempo and Straits returned only page navigation, ABC is Australian news, and there is no reddit/x sentiment signal, so nothing displaces the Gerindra-anchored arithmetic (Gerindra+NasDem+PKB+PAN+PKS = 324 without PDIP). I hold the score near the prior 88 and nudge one point on the persistent front-runner framing, with the race still open pending the plenary vote."
   }
 ]
