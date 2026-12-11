@@ -128,7 +128,8 @@ def main():
       '{"sug":<int>,"amr":<int>,"final":<bool>,"winner":"Sugiono"|"Amran"|null,'
       '"new_sources":["url",...],'
       '"drivers":["<bullet: a concrete cause of the score change, e.g. a headline or signal>,...],'
-      '"reasoning":"<2-4 sentences: which sources/signals move the score vs previous>"}\n'
+      '"reasoning":"<2-4 sentences: which sources/signals move the score vs previous>",'
+      '"id":{"reasoning":"<Indonesian translation of reasoning>","drivers":["<Indonesian bullets>"]}}\n'
       "sug+amr=100. drivers = bullet list of what moved the score (empty if unchanged)."
     )
     r=subprocess.run(["pi","-p","--no-tools","--no-session","--mode","text",prompt],capture_output=True,text=True,timeout=180)
@@ -147,7 +148,7 @@ def main():
     save_sources(sources)
     ts=datetime.datetime.now(zoneinfo.ZoneInfo("Asia/Jakarta")).isoformat(timespec="seconds")
     label="FINAL DECISION" if final else f"LLM multi-source score #{len(d)}"
-    d.append({"t":ts,"sug":sug,"amr":amr,"label":label,"drivers":drivers,"reasoning":reason})
+    d.append({"t":ts,"sug":sug,"amr":amr,"label":label,"drivers":drivers,"reasoning":reason,"id":j.get("id")})
     json.dump(d,open("data.json","w"),ensure_ascii=False,indent=2)
     json.dump({"final":final,"winner":winner,"t":ts},open("final.json","w"))
     sha=subprocess.run(["gh","api",f"repos/{REPO}/contents/data.json","--jq",".sha"],capture_output=True,text=True).stdout.strip()
