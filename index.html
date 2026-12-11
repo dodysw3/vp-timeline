@@ -192,7 +192,14 @@ function fmt(t){return new Date(t).toLocaleString(LANG==='id'?'id-ID':'en-GB',{d
 function tick(){$('clock').textContent=new Date().toLocaleString('en-GB',{weekday:'short',day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit',second:'2-digit',timeZone:'Asia/Jakarta'})+' WIB';}
 setInterval(tick,1000);tick();
 function etxt(e){return (e&&e.id&&LANG==='id')?e.id:e;}
-function openM(i){const d=DATA[i];const L=etxt(d);$('m-t').textContent=fmt(d.t)+' — '+(d.label||'');
+function lbl(l){if(LANG!=='id')return l;const s=String(l||'');
+  if(/FINAL DECISION/i.test(s))return 'PUTUSAN FINAL';
+  if(/LLM multi-source score/i.test(s))return s.replace(/LLM multi-source score/i,'Skor LLM multi-sumber');
+  if(/Baseline prediction/i.test(s))return 'Prediksi dasar (pra-sesi)';
+  if(/Updated after/i.test(s))return s.replace(/Updated after/i,'Diperbarui setelah');
+  if(/insider/i.test(s))return 'Panggilan orang-dalam (insider)';
+  return s;}
+function openM(i){const d=DATA[i];const L=etxt(d);$('m-t').textContent=fmt(d.t)+' — '+lbl(d.label);
   $('m-p').innerHTML='<span style="color:var(--sug)">Sugiono '+d.sug+'%</span> · <span style="color:var(--amr)">Amran '+d.amr+'%</span>';
   $('m-b').textContent=L.reasoning||'';$('modal').classList.add('open');}
 function closeM(){$('modal').classList.remove('open');}
