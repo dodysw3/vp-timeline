@@ -61,5 +61,12 @@
     "amr": 13,
     "label": "read-and-score update #8",
     "reasoning": "READ-AND-SCORE UPDATE\nSignals read from 8 headlines/snippets: front.?runn?er(+3s/+0a); consensus(+2s/+0a).\nSignal weights -> Sugiono +5, Amran +0; net delta +5 from prior 82%.\nNew score: Sugiono 87% / Amran 13%.\n\nLATEST ANALYSIS (carried forward):\nHearing the rooms, not the press releases. Prabowo (the end user) wants an extension of himself, not a second power center -> Sugiono. Gerindra war-room is publicly all-in for Sugiono; the strongmen (Dasco, Muzani) have a flicker preferring non-party Amran but it's subordinate to Prabowo's word. Megawati/PDIP effectively backs Sugiono for stability after the Gibran implosion. Golkar's Amran flip is bargaining (portfolio / 2029 slot), not conviction. SBY/Demokrat go with consensus. DPD gives Amran regional votes but can't stop a 434-vote bloc. Tiebreak picks the loyalist. One failure mode (~15-20%): Prabowo changes his mind at the altar and steers to Amran for public optics. Verdict: Sugiono ~80-85%."
+  },
+  {
+    "t": "2026-12-11T12:47:26+07:00",
+    "sug": 86,
+    "amr": 14,
+    "label": "LLM read-and-score #9",
+    "reasoning": "The MPR speaker's line that the new VP 'must ensure success of Prabowo's programs' and the repeated 'Sugiono front runner' framing keep the Gerindra-anchored bloc aligned with Sugiono, holding the seat arithmetic (324-434 of 580) as decisive. The only counter-signal is 'Prabowo seeks coalition consensus,' which hints at a possible cross-bloc compromise and gives Amran a small tail, plus Amran's own MPR speech and dedication pledge show he is still actively courting non-Gerindra seats. Net effect is a one-point trim from 87/13 rather than a directional change; no new decisive information in the closed-door consultation."
   }
 ]
