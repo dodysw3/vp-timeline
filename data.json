@@ -145,5 +145,18 @@
     "amr": 15,
     "label": "LLM multi-source score #20",
     "reasoning": "No source announces a winner yet: gnews-main/sug/amran/angle remain procedural (Prabowo 'seeks coalition consensus', Sugiono 'seen as front runner' while officially neutral, Amran's economic-vision and agricultural-transformation speeches), and the Antara live feed still shows the plenary running with both candidates' remarks minutes old, so the score is held at 85/15 rather than moved. Gerindra's preference for consensus-over-voting and the 'spare tyre' framing of the office keep Sugiono favoured, while PKS's prediction that voting will be needed and PDI-P's insistence on a two-round vote rule are the main upside for Amran. The antara/abc/tempo/straits fetches are noise or boilerplate, and the Google News RSS is rate-limited, so no incremental signal justifies a shift from the prior 85/15."
+  },
+  {
+    "t": "2026-12-11T15:06:06+07:00",
+    "sug": 83,
+    "amr": 17,
+    "label": "LLM multi-source score #21",
+    "drivers": [
+      "gnews-angle: 'Amran gains favour as Sugiono courts coalition support' (Jakarta Post / The Star) — first headline framing Amran as rising rather than trailing",
+      "Mechanism uncertainty persists: Gerindra pushes musyawarah/consensus while PKS predicts a vote and PDI-P says consensus only applies after two failed ballots (gnews-vote), keeping a contested outcome live",
+      "Antara live feed still shows only plenary speeches ('Sugiono says Prabowo boosted Indonesia's global standing', 'Amran highlights agricultural transformation') with no declared winner",
+      "'Spare tyre' framing (ABC) and 'Prabowo officially neutral' (Asia News Network) keep Prabowo-endorsement leverage for Sugiono as the dominant structural factor"
+    ],
+    "reasoning": "No source has announced a result, so this stays a pre-decision update rather than a final call. The main mover is the Jakarta Post/The Star 'Amran gains favour as Sugiono courts coalition support' angle, which nudges Amran from ~15% to ~17% by suggesting coalition math is not fully locked behind Sugiono. Gerindra's preference for consensus over voting, plus PKS's prediction of a ballot and PDI-P's procedural reading, adds tail risk to a contested outcome, while Sugiono's front-runner status and Prabowo linkage keep him dominant."
   }
 ]
