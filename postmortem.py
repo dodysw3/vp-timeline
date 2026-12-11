@@ -41,7 +41,7 @@ def main():
     sha=subprocess.run(["gh","api","repos/dodysw3/vp-timeline/contents/data.json","--jq",".sha"],capture_output=True,text=True).stdout.strip()
     import base64; b64=base64.b64encode(open("data.json","rb").read()).decode()
     subprocess.run(["gh","api","-X","PUT","repos/dodysw3/vp-timeline/contents/data.json","-f",f"message=post-mortem {ts}","-f",f"content={b64}","-f",f"sha={sha}"],capture_output=True,text=True)
-    print(f"post-mortem #{len(d)}: hindsight={hs}/{100-hs}; lessons={len(lessons)}")
+    print(f"post-mortem #{len(d)}: scores={sug}/{amr}; lessons={len(lessons)}")
 
 if __name__=="__main__":
     main()
