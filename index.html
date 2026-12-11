@@ -191,11 +191,6 @@ function render(){
       onClick:(e,els)=>{if(els.length)openM(els[0].index);}}});
   // date chips (reasoning hidden until clicked)
   $('chips').innerHTML=DATA.map((d,i)=>'<button class="chip '+(d.sug>=d.amr?'lead-s':'lead-a')+'" onclick="openM('+i+')">'+fmt(d.t)+'</button>').join('');
-  // visible cumulative post-mortem (newest first)
-  const pm=DATA.filter(e=>String(e.label||'').startsWith('post-mortem')).slice().reverse();
-  $('pm').innerHTML=pm.map(e=>'<div class="pmrow"><div class="pmt">'+fmt(e.t)+' · '+e.label+'</div>'+
-    (e.drivers&&e.drivers.length?'<ul>'+e.drivers.map(x=>'<li>'+x+'</li>').join('')+'</ul>':'')+
-    (e.reasoning?'<div class="pmr">'+e.reasoning+'</div>':'')+'</div>').join('')||'<div class="none">none yet</div>';
 }
 fetch('data.json?t='+Date.now()).then(r=>r.json()).then(d=>{DATA=d;render();});
 fetch('worldmodel.json?t='+Date.now()).then(r=>r.json()).then(w=>{
@@ -203,6 +198,11 @@ fetch('worldmodel.json?t='+Date.now()).then(r=>r.json()).then(w=>{
     '<div class="pmr" style="color:#d1d5db">'+w.summary+'</div>'+
     '<div class="pmr" style="color:#d1d5db"><b>World model:</b> '+w.world_model+'</div>'+
     '<ul>'+w.lessons.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
+}).catch(()=>{});
+fetch('postmortem.json?t='+Date.now()).then(r=>r.json()).then(p=>{
+  $('pm').innerHTML='<div class="pmt">updated '+fmt(p.updated)+'</div>'+
+    '<div class="pmr" style="color:#d1d5db">'+p.accountability+'</div>'+
+    '<ul>'+p.lessons.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
 }).catch(()=>{});
 fetch('theory.json?t='+Date.now()).then(r=>r.json()).then(t=>{
   $('th').innerHTML='<div class="pmr" style="color:#d1d5db"><b>'+t.name+'</b> · '+t.family+'</div>'+
