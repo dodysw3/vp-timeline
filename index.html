@@ -6,168 +6,170 @@
 <title>2026 Indonesia VP Succession — Live Call</title>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
 <style>
-  :root{
-    --bg:#0a0e17; --panel:#111827; --panel2:#0d1320; --border:#1f2937;
-    --text:#f3f4f6; --muted:#9ca3af; --sug:#22c55e; --amr:#ef4444; --accent:#60a5fa;
-  }
+  :root{--bg:#0a0e17;--panel:#111827;--panel2:#0d1320;--border:#1f2937;--text:#f3f4f6;--muted:#9ca3af;
+        --sug:#22c55e;--amr:#ef4444;--accent:#60a5fa;}
   *{box-sizing:border-box;margin:0;padding:0}
-  body{background:var(--bg);color:var(--text);
-    font:15px/1.5 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-    -webkit-font-smoothing:antialiased}
+  body{background:var(--bg);color:var(--text);font:15px/1.5 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
   .num{font-variant-numeric:tabular-nums;font-weight:800;letter-spacing:-.02em}
-  /* header */
-  header{position:sticky;top:0;z-index:20;background:rgba(10,14,23,.92);backdrop-filter:blur(8px);
-    border-bottom:1px solid var(--border)}
+  header{position:sticky;top:0;z-index:20;background:rgba(10,14,23,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--border)}
   .hwrap{max-width:1180px;margin:0 auto;padding:14px 22px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
   .brand{font-size:13px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
-  .live{display:inline-flex;align-items:center;gap:7px;font-size:11px;font-weight:800;letter-spacing:.14em;
-    text-transform:uppercase;color:#fecaca;background:#7f1d1d33;border:1px solid #ef444455;
-    padding:5px 10px;border-radius:999px}
+  .live{display:inline-flex;align-items:center;gap:7px;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#fecaca;background:#7f1d1d33;border:1px solid #ef444455;padding:5px 10px;border-radius:999px}
   .live .dot{width:8px;height:8px;border-radius:50%;background:var(--amr);animation:pulse 1.4s infinite}
   @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
   .clock{margin-left:auto;font-size:12px;color:var(--muted)}
-  /* hero */
-  .hero{max-width:1180px;margin:0 auto;padding:34px 22px 8px}
+  .hero{max-width:1180px;margin:0 auto;padding:30px 22px 6px}
   .kicker{font-size:12px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--accent)}
-  h1{font-size:clamp(28px,5vw,52px);font-weight:900;letter-spacing:-.03em;line-height:1.02;margin:8px 0 6px}
-  .sub{color:var(--muted);font-size:14px;max-width:760px}
-  .callbar{margin:18px 0 0;border:1px solid var(--border);border-radius:12px;overflow:hidden;
-    display:grid;grid-template-columns:1fr 1fr}
-  .callbar .side{padding:14px 18px}
+  h1{font-size:clamp(26px,4.6vw,46px);font-weight:900;letter-spacing:-.03em;line-height:1.03;margin:8px 0 6px}
+  .sub{color:var(--muted);font-size:14px;max-width:780px}
+  .callbar{margin:16px 0 0;border:1px solid var(--border);border-radius:12px;overflow:hidden;display:grid;grid-template-columns:1fr 1fr}
+  .callbar .side{padding:12px 18px;display:flex;align-items:center;gap:12px}
   .callbar .s{background:linear-gradient(90deg,#14532d55,transparent)}
-  .callbar .a{background:linear-gradient(270deg,#7f1d1d55,transparent);text-align:right}
-  .callbar .nm{font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase}
-  .callbar .pc{font-size:34px;font-weight:900;letter-spacing:-.02em}
+  .callbar .a{background:linear-gradient(270deg,#7f1d1d55,transparent);justify-content:flex-end;text-align:right}
+  .callbar img{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid var(--border)}
+  .callbar .nm{font-size:13px;font-weight:800;letter-spacing:.05em;text-transform:uppercase}
+  .callbar .pc{font-size:30px;font-weight:900}
   .callbar .s .pc{color:var(--sug)} .callbar .a .pc{color:var(--amr)}
-  .callbar .mid{grid-column:1/3;text-align:center;background:var(--panel2);border-top:1px solid var(--border);
-    padding:8px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-  /* cards */
-  .wrap{max-width:1180px;margin:0 auto;padding:18px 22px 90px}
+  .callbar .mid{grid-column:1/3;text-align:center;background:var(--panel2);border-top:1px solid var(--border);padding:7px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .wrap{max-width:1180px;margin:0 auto;padding:16px 22px 90px}
   .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-  @media(max-width:760px){.grid2,.callbar{grid-template-columns:1fr}.callbar .a{text-align:left}}
-  .card{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:18px}
-  .cand{position:relative;overflow:hidden}
+  @media(max-width:760px){.grid2,.callbar{grid-template-columns:1fr}.callbar .a{justify-content:flex-start;text-align:left}}
+  .card{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:16px}
+  .cand{position:relative;overflow:hidden;display:flex;gap:14px;align-items:center}
   .cand .bar{position:absolute;left:0;top:0;bottom:0;width:6px}
   .cand.s .bar{background:var(--sug)} .cand.a .bar{background:var(--amr)}
-  .cand .role{font-size:12px;color:var(--muted);margin-top:2px}
-  .cand .big{font-size:56px;font-weight:900;letter-spacing:-.03em;margin:6px 0}
+  .cand img{width:74px;height:74px;border-radius:12px;object-fit:cover;border:1px solid var(--border)}
+  .cand .role{font-size:12px;color:var(--muted)}
+  .cand .big{font-size:40px;font-weight:900}
   .cand.s .big{color:var(--sug)} .cand.a .big{color:var(--amr)}
-  .track{height:10px;border-radius:999px;background:#0b1220;overflow:hidden;border:1px solid var(--border)}
+  .track{height:9px;border-radius:999px;background:#0b1220;overflow:hidden;border:1px solid var(--border);margin-top:6px}
   .fill{height:100%;border-radius:999px;transition:width .6s}
   .cand.s .fill{background:var(--sug)} .cand.a .fill{background:var(--amr)}
-  h2{font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
-  .chartbox{position:relative;height:360px}
+  h2{font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+  /* drivers */
+  .drivers{border:1px solid var(--border);border-left:5px solid var(--accent);border-radius:10px;background:var(--panel2);padding:12px 16px;margin:14px 0}
+  .drivers .dh{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+  .drivers .dt{font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+  .drivers .dd{font-size:13px;font-weight:800}
+  .drivers ul{margin:8px 0 0 18px}
+  .drivers li{margin:3px 0;color:#d1d5db}
+  .drivers .none{color:var(--muted);font-size:13px}
+  .chartbox{position:relative;height:340px}
   .hint{color:var(--muted);font-size:12px;margin-top:8px}
-  /* log */
-  .entry{border:1px solid var(--border);border-left-width:5px;border-radius:10px;background:var(--panel2);
-    padding:14px 16px;margin:10px 0;scroll-margin-top:90px;transition:background .3s,border-color .3s,transform .2s}
-  .entry.hl{background:#17233a;border-color:var(--accent);transform:translateX(4px)}
-  .entry.lead-s{border-left-color:var(--sug)} .entry.lead-a{border-left-color:var(--amr)}
-  .entry .head{display:flex;justify-content:space-between;gap:12px;align-items:baseline;cursor:pointer;flex-wrap:wrap}
-  .entry .time{color:var(--accent);font-weight:800;font-size:13px;letter-spacing:.02em}
-  .entry .pct{font-size:13px}
-  .entry .pct .s{color:var(--sug);font-weight:800} .entry .pct .a{color:var(--amr);font-weight:800}
-  .entry .label{font-weight:800;margin:8px 0 4px;font-size:15px}
-  .entry .body{white-space:pre-wrap;color:#d1d5db;font-size:14px}
-  .tag{display:inline-block;font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;
-    padding:2px 8px;border-radius:999px;margin-left:8px;vertical-align:middle}
-  .tag.auto{background:#1e3a8a33;color:#93c5fd;border:1px solid #1e3a8a66}
-  .tag.human{background:#7c2d1233;color:#fdba74;border:1px solid #7c2d1266}
-  footer{color:var(--muted);font-size:12px;text-align:center;padding:26px}
+  /* timeline chips */
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 4px}
+  .chip{cursor:pointer;border:1px solid var(--border);background:var(--panel2);color:var(--text);
+        border-radius:999px;padding:6px 12px;font-size:12px;font-weight:700}
+  .chip:hover{border-color:var(--accent)}
+  .chip.lead-s{border-left:4px solid var(--sug)} .chip.lead-a{border-left:4px solid var(--amr)}
+  /* indicators */
+  .inds{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+  .ind{background:var(--panel2);border:1px solid var(--border);border-radius:10px;padding:12px}
+  .ind .t{font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+  .ind .v{font-size:16px;font-weight:800;margin:4px 0}
+  .ind .d{font-size:12px;color:var(--muted)}
+  .ind a{color:var(--accent);font-size:12px}
+  /* modal */
+  .modal{position:fixed;inset:0;background:rgba(0,0,0,.6);display:none;align-items:center;justify-content:center;z-index:50;padding:20px}
+  .modal.open{display:flex}
+  .modal .box{max-width:720px;width:100%;max-height:80vh;overflow:auto;background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:18px}
+  .modal .mh{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+  .modal .mt{color:var(--accent);font-weight:800}
+  .modal .x{cursor:pointer;border:1px solid var(--border);background:none;color:var(--text);border-radius:8px;padding:4px 10px}
+  .modal .mp{font-size:13px;margin:8px 0}
+  .modal .mb{white-space:pre-wrap;color:#d1d5db}
+  footer{color:var(--muted);font-size:12px;text-align:center;padding:24px}
 </style>
 </head>
 <body>
-<header>
-  <div class="hwrap">
-    <span class="brand">Election Call · Indonesia</span>
-    <span class="live"><span class="dot"></span>Live · Decision 14:00 WIB</span>
-    <span class="clock" id="clock"></span>
-  </div>
-</header>
+<header><div class="hwrap">
+  <span class="brand">Election Call · Indonesia</span>
+  <span class="live"><span class="dot"></span>Live · Decision 14:00 WIB</span>
+  <span class="clock" id="clock"></span>
+</div></header>
 
 <div class="hero">
   <div class="kicker">People's Consultative Assembly · Plenary Session</div>
   <h1>Who is the next Vice President of Indonesia?</h1>
-  <div class="sub">Filling the seat vacated by Gibran Rakabuming Raka (resigned 12 Nov 2026) for the remainder of the 2024–2029 term. Two nominees of President Prabowo Subianto face the MPR.</div>
+  <div class="sub">Filling the seat vacated by Gibran Rakabuming Raka (resigned 12 Nov 2026) for the remainder of the 2024–2029 term.</div>
   <div class="callbar">
-    <div class="side s"><div class="nm">Sugiono</div><div class="pc num" id="cb-s">–</div></div>
-    <div class="side a"><div class="nm">Amran Sulaiman</div><div class="pc num" id="cb-a">–</div></div>
+    <div class="side s"><img src="sugiono.jpg" alt="Sugiono"><div><div class="nm">Sugiono</div><div class="pc num" id="cb-s">–</div></div></div>
+    <div class="side a"><img src="amran.png" alt="Amran"><div><div class="nm">Amran Sulaiman</div><div class="pc num" id="cb-a">–</div></div></div>
     <div class="mid" id="cb-status">Projection pending</div>
   </div>
 </div>
 
 <div class="wrap">
   <div class="grid2">
-    <div class="card cand s"><div class="bar"></div>
-      <h2 style="color:var(--sug)">Sugiono</h2>
-      <div class="role">Coordinating Minister · Gerindra Sec-Gen · Prabowo protégé</div>
-      <div class="big num" id="c-s">–</div>
-      <div class="track"><div class="fill" id="f-s" style="width:0%"></div></div>
-    </div>
-    <div class="card cand a"><div class="bar"></div>
-      <h2 style="color:var(--amr)">Amran Sulaiman</h2>
-      <div class="role">Agriculture Minister · non-party · food-security executor</div>
-      <div class="big num" id="c-a">–</div>
-      <div class="track"><div class="fill" id="f-a" style="width:0%"></div></div>
-    </div>
+    <div class="card cand s"><div class="bar"></div><img src="sugiono.jpg" alt="Sugiono">
+      <div><h2 style="color:var(--sug)">Sugiono</h2><div class="role">Menko PMK · Gerindra Sec-Gen · Prabowo protégé</div>
+      <div class="big num" id="c-s">–</div><div class="track"><div class="fill" id="f-s"></div></div></div></div>
+    <div class="card cand a"><div class="bar"></div><img src="amran.png" alt="Amran">
+      <div><h2 style="color:var(--amr)">Amran Sulaiman</h2><div class="role">Agriculture Minister · non-party · food-security executor</div>
+      <div class="big num" id="c-a">–</div><div class="track"><div class="fill" id="f-a"></div></div></div></div>
   </div>
 
-  <div class="card" style="margin-top:16px">
+  <div class="drivers" id="drivers"></div>
+
+  <div class="card">
     <h2>Projection trend</h2>
     <div class="chartbox"><canvas id="chart"></canvas></div>
-    <div class="hint">Click or hover a point to jump to that moment's reasoning. Log below is newest-first.</div>
+    <div class="hint">Click a point or a date below to open that moment's reasoning.</div>
+    <div class="chips" id="chips"></div>
   </div>
 
   <div class="card" style="margin-top:16px">
-    <h2>Reasoning log · newest first</h2>
-    <div id="log"></div>
+    <h2>Indonesia indicators · KPU Pemilu 2024</h2>
+    <div class="inds">
+      <div class="ind"><div class="t">Presidential 2024 (KPU)</div><div class="v">Prabowo 85.9M · Anies 58.5M · Ganjar 50.5M</div><div class="d">Turnout 81.7% · first round</div><a href="https://infopemilu.kpu.go.id/" target="_blank">infopemilu.kpu.go.id</a></div>
+      <div class="ind"><div class="t">MPR seat map (DPR+DPD)</div><div class="v">PDIP 110 · Golkar 102 · Gerindra 86</div><div class="d">NasDem 69 · PKB 68 · PKS 53 · PAN 48 · Demokrat 44 · DPD 152</div><a href="https://www.kpu.go.id/" target="_blank">kpu.go.id</a></div>
+      <div class="ind"><div class="t">Vacancy trigger</div><div class="v">Gibran resigned 12 Nov 2026</div><div class="d">MPR must elect within 60 days (Art. 8(2))</div></div>
+      <div class="ind"><div class="t">Session quorum</div><div class="v">715 / 727 MPR present</div><div class="d">Majority = 367 votes</div></div>
+    </div>
   </div>
 </div>
-<footer>Auto-updated every ~10 minutes · source: public reporting + analyst commentary · not financial advice</footer>
 
+<div class="modal" id="modal"><div class="box">
+  <div class="mh"><span class="mt" id="m-t"></span><button class="x" onclick="closeM()">close</button></div>
+  <div class="mp" id="m-p"></div><div class="mb" id="m-b"></div>
+</div></div>
+
+<footer>Auto-updated every ~10 min · multi-source LLM scoring · not financial advice</footer>
 <script>
 let DATA=[];
 const $=id=>document.getElementById(id);
 function fmt(t){return new Date(t).toLocaleString('en-GB',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'Asia/Jakarta'})+' WIB';}
 function tick(){$('clock').textContent=new Date().toLocaleString('en-GB',{weekday:'short',day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit',second:'2-digit',timeZone:'Asia/Jakarta'})+' WIB';}
 setInterval(tick,1000);tick();
+function openM(i){const d=DATA[i];$('m-t').textContent=fmt(d.t)+' — '+(d.label||'');
+  $('m-p').innerHTML='<span style="color:var(--sug)">Sugiono '+d.sug+'%</span> · <span style="color:var(--amr)">Amran '+d.amr+'%</span>';
+  $('m-b').textContent=d.reasoning||'';$('modal').classList.add('open');}
+function closeM(){$('modal').classList.remove('open');}
+$('modal').addEventListener('click',e=>{if(e.target.id==='modal')closeM();});
 function render(){
-  const last=DATA[DATA.length-1];
-  // call bar + cards
-  $('cb-s').textContent=last.sug+'%'; $('cb-a').textContent=last.amr+'%';
-  $('c-s').textContent=last.sug+'%'; $('c-a').textContent=last.amr+'%';
-  $('f-s').style.width=last.sug+'%'; $('f-a').style.width=last.amr+'%';
-  $('cb-status').textContent = last.sug>=last.amr ? 'Sugiono projected' : 'Amran projected';
-  // chart (chronological)
-  const labels=DATA.map(d=>fmt(d.t));
-  new Chart($('chart'),{type:'line',data:{labels,datasets:[
+  const last=DATA[DATA.length-1], prev=DATA.length>1?DATA[DATA.length-2]:last;
+  $('cb-s').textContent=last.sug+'%';$('cb-a').textContent=last.amr+'%';
+  $('c-s').textContent=last.sug+'%';$('c-a').textContent=last.amr+'%';
+  $('f-s').style.width=last.sug+'%';$('f-a').style.width=last.amr+'%';
+  $('cb-status').textContent=last.sug>=last.amr?'Sugiono projected':'Amran projected';
+  // drivers above chart
+  const diff=last.sug-prev.sug;
+  const dr=last.drivers||[];
+  if(diff!==0&&dr.length){
+    $('drivers').innerHTML='<div class="dh"><span class="dt">Why the score moved</span><span class="dd" style="color:'+(diff>0?'var(--sug)':'var(--amr)')+'">'+(diff>0?'+':'')+diff+' pts · Sugiono '+prev.sug+'% → '+last.sug+'%</span></div><ul>'+dr.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
+  } else {
+    $('drivers').innerHTML='<div class="dh"><span class="dt">Why the score moved</span></div><div class="none">No change this cycle ('+last.sug+'% / '+last.amr+'%).</div>';
+  }
+  // chart
+  new Chart($('chart'),{type:'line',data:{labels:DATA.map(d=>fmt(d.t)),datasets:[
     {label:'Sugiono',data:DATA.map(d=>d.sug),borderColor:'#22c55e',backgroundColor:'#22c55e22',tension:.35,fill:true,pointRadius:5,pointHoverRadius:9,borderWidth:3},
-    {label:'Amran',data:DATA.map(d=>d.amr),borderColor:'#ef4444',backgroundColor:'#ef444422',tension:.35,fill:true,pointRadius:5,pointHoverRadius:9,borderWidth:3}
-  ]},options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},
-    scales:{y:{min:0,max:100,ticks:{callback:v=>v+'%',color:'#9ca3af'},grid:{color:'#1f2937'}},
-            x:{ticks:{color:'#9ca3af'},grid:{color:'#1f2937'}}},
-    plugins:{legend:{labels:{color:'#e5e7eb'}},tooltip:{backgroundColor:'#111827',borderColor:'#1f2937',borderWidth:1,titleColor:'#f3f4f6',bodyColor:'#d1d5db',callbacks:{label:c=>c.dataset.label+': '+c.parsed.y+'%'}}},
-    onClick:(e,els)=>{if(els.length)jump(els[0].index);}
-  }});
-  // log newest-first
-  const rev=DATA.map((d,i)=>({d,i})).reverse();
-  $('log').innerHTML=rev.map(({d,i})=>{
-    const lead=d.sug>=d.amr?'lead-s':'lead-a';
-    const auto=/auto-update/i.test(d.label||'');
-    return `<div class="entry ${lead}" id="entry-${i}">
-      <div class="head" onclick="jump(${i})">
-        <span class="time">${fmt(d.t)}<span class="tag ${auto?'auto':'human'}">${auto?'auto':'analyst'}</span></span>
-        <span class="pct"><span class="s">Sugiono ${d.sug}%</span> · <span class="a">Amran ${d.amr}%</span></span>
-      </div>
-      <div class="label">${d.label||''}</div>
-      <div class="body">${d.reasoning||''}</div>
-    </div>`;
-  }).join('');
-}
-function jump(i){
-  document.querySelectorAll('.entry').forEach(e=>e.classList.remove('hl'));
-  const el=$('entry-'+i);
-  if(el){el.classList.add('hl');el.scrollIntoView({behavior:'smooth',block:'center'});}
+    {label:'Amran',data:DATA.map(d=>d.amr),borderColor:'#ef4444',backgroundColor:'#ef444422',tension:.35,fill:true,pointRadius:5,pointHoverRadius:9,borderWidth:3}]},
+    options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},
+      scales:{y:{min:0,max:100,ticks:{callback:v=>v+'%',color:'#9ca3af'},grid:{color:'#1f2937'}},x:{ticks:{color:'#9ca3af'},grid:{color:'#1f2937'}}},
+      plugins:{legend:{labels:{color:'#e5e7eb'}},tooltip:{backgroundColor:'#111827',borderColor:'#1f2937',borderWidth:1}},
+      onClick:(e,els)=>{if(els.length)openM(els[0].index);}}});
+  // date chips (reasoning hidden until clicked)
+  $('chips').innerHTML=DATA.map((d,i)=>'<button class="chip '+(d.sug>=d.amr?'lead-s':'lead-a')+'" onclick="openM('+i+')">'+fmt(d.t)+'</button>').join('');
 }
 fetch('data.json?t='+Date.now()).then(r=>r.json()).then(d=>{DATA=d;render();});
 </script>
