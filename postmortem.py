@@ -25,8 +25,9 @@ def main():
       "Revise and deepen the SAME analysis: own the mistake plainly, keep the full cumulative bullet list "
       "of causes, add anything new. No hedging.\n"
       "Reply with ONLY JSON:\n"
-      '{"accountability":"<2-3 sentences owning the error>","lessons":["<cumulative bullet>",...],'\n
-      '"new_insight":"<what this cycle adds>"}\n'
+      '{"accountability":"<2-3 sentences owning the error>","lessons":["<cumulative bullet>",...],'
+      '"new_insight":"<what this cycle adds>",'
+      '"id":{"accountability":"<Indonesian>","lessons":["<Indonesian bullets>"]}}\n'
     )
     r=subprocess.run(["pi","-p","--no-tools","--no-session","--mode","text",prompt],capture_output=True,text=True,timeout=180)
     m=re.search(r"\{.*\}",r.stdout,re.S)
@@ -37,7 +38,8 @@ def main():
         acc=(j.get("accountability","")+" "+j.get("new_insight","")).strip()
     except Exception as e: print("parse fail:",e); return
     ts=datetime.datetime.now(zoneinfo.ZoneInfo("Asia/Jakarta")).isoformat(timespec="seconds")
-    json.dump({"updated":ts,"accountability":acc,"lessons":lessons},open("postmortem.json","w"),ensure_ascii=False,indent=2)
+    idb=j.get("id") or prior.get("id")
+    json.dump({"updated":ts,"accountability":acc,"lessons":lessons,"id":idb},open("postmortem.json","w"),ensure_ascii=False,indent=2)
     push("postmortem.json",f"post-mortem single {ts}")
     print(f"post-mortem single updated: lessons={len(lessons)}")
 
