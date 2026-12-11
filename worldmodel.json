@@ -1,0 +1,13 @@
+{
+  "updated": "2026-12-11T16:05:00+07:00",
+  "summary": "Indonesia's VP vacancy is decided by MPR through musyawarah mufakat (consensus), not a floor vote. The seat-arithmetic 'vote' model was the wrong frame: the winner is whoever the candidates and factions agree on in a closed joint session, and the party-backed candidate can defer to a non-party executor for stability.",
+  "world_model": "Decision chain: (1) patron (President) nominates a 2-name slate from his cabinet; (2) MPR factions + DPD negotiate in a closed joint session (rapat gabungan); (3) the two candidates confer and one may defer ('mempersilakan'); (4) plenary ratifies unanimously by mufakat. Probability must weight 'who will defer' and 'faction agreement', not seat counts. When both nominees are presidential loyalists, the non-party executor can win if the party-backed one yields.",
+  "lessons": [
+    "Model the mechanism, not the ballot: mufakat consensus, not a vote; seat arithmetic was the wrong prior.",
+    "Watch for the deferral signal ('mempersilakan') - it is the actual decision point, not the plenary vote.",
+    "Procedural media framing ('consensus vs voting') is not predictive; the outcome is set in the closed joint session.",
+    "A flat score while sources are procedural hides regime change; re-anchor when the mechanism flips.",
+    "Loyalty + stability trump seniority: Gerindra's protégé deferred to the non-party food-security executor.",
+    "Ratification is unanimous; the only real contest is the prior consensus, so track faction statements, not vote counts."
+  ]
+}
