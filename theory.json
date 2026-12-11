@@ -1,7 +1,11 @@
 {
   "name": "Consensus-Deference Game (CDG)",
   "family": "cooperative bargaining + signalling game; generalises (and replaces) simple voting/seat-count models for mufakat bodies",
-  "players": ["patron (President)", "factions (parties + DPD groups)", "candidates C1, C2"],
+  "players": [
+    "patron (President)",
+    "factions (parties + DPD groups)",
+    "candidates C1, C2"
+  ],
   "mechanism": [
     "patron nominates a 2-name slate from his cabinet",
     "closed joint session (rapat gabungan) bargains over a consensus pair",
@@ -11,5 +15,36 @@
   "solution_concept": "Nash bargaining over feasible consensus pairs; disagreement point = revote/runoff (costly for patron). The agreed candidate maximises joint surplus = coalition stability + patron loyalty.",
   "deference_rule": "a candidate defers when reputational gain (patron favour, coalition stability, repeated-game reputation) exceeds the discounted value of office: defer iff r > delta * V(office).",
   "prediction_formula": "P(c) = softmax( b1*faction_support(c) + b2*patron_pref(c) + b3*deference(c) + b4*consensus_mechanism )",
-  "generalization": ["party leadership contests", "cabinet portfolio allocation", "MPR / speaker elections", "coalition bargaining", "any mufakat (consensus) body"]
+  "generalization": [
+    "party leadership contests",
+    "cabinet portfolio allocation",
+    "MPR / speaker elections",
+    "coalition bargaining",
+    "any mufakat (consensus) body"
+  ],
+  "id": {
+    "name": "Permainan Konsensus-Pengalah (CDG)",
+    "family": "permainan tawar-menawar kooperatif + sinyal; menggeneralisasi (dan menggantikan) model pemungutan suara/jumlah kursi untuk badan mufakat",
+    "players": [
+      "patron (Presiden)",
+      "fraksi (partai + DPD)",
+      "kandidat C1, C2"
+    ],
+    "mechanism": [
+      "patron menominasikan daftar 2 nama dari kabinetnya",
+      "sidang gabungan tertutup (rapat gabungan) bernegosiasi atas pasangan konsensus",
+      "satu kandidat bisa mengalah ('mempersilakan')",
+      "paripurna mengesahkan bulat oleh musyawarah mufakat"
+    ],
+    "solution_concept": "Tawar-menawar Nash atas pasangan konsensus yang layak; titik disagree = voting ulang/runoff (mahal bagi patron). Kandidat yang disepakati memaksimalkan surplus gabungan = stabilitas koalisi + loyalitas patron.",
+    "deference_rule": "satu kandidat mengalah bila gain reputasi (favor patron, stabilitas koalisi, reputasi permainan berulang) melebihi nilai jabatan yang terdiskon: mengalah iff r > delta * V(jabatan).",
+    "prediction_formula": "P(c) = softmax( b1*dukungan_fraksi(c) + b2*preferensi_patron(c) + b3*mengalah(c) + b4*mekanisme_konsensus )",
+    "generalization": [
+      "kontes kepemimpinan partai",
+      "alokasi portofolio kabinet",
+      "pemilihan MPR / ketua",
+      "tawar-menawar koalisi",
+      "badan mufakat mana pun"
+    ]
+  }
 }
