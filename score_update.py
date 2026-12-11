@@ -3,6 +3,7 @@
 latest news from all sources, re-analyzes the prediction, appends + pushes, flags FINAL."""
 import json, re, subprocess, html, datetime, zoneinfo, sys, os
 from urllib.parse import urlparse
+import model
 
 REPO="dodysw3/vp-timeline"
 JINA="https://r.jina.ai/"
@@ -63,6 +64,30 @@ def fetch_source(s):
     if k=="jina": return jina(s["url"]),[]
     return [],[]
 
+def collect():
+    sources=load_sources()
+    known={s["label"] for s in sources}|{urlparse(s["url"]).netloc for s in sources if s["kind"]!="gnews"}
+    allnews={}; newlinks=[]
+    for s in sources:
+        try:
+            texts,links=fetch_source(s)
+            if texts: allnews[s["label"]]=texts[:6]
+            newlinks+=links
+        except Exception: pass
+    for l in newlinks:
+        dom=urlparse(l).netloc.replace("www.","")
+        if not dom or dom in known or "google.com" in dom: continue
+        known.add(dom)
+        texts=jina(l,limit=900)
+        if texts:
+            allnews["new:"+dom]=texts
+            sources.append({"label":"new:"+dom,"kind":"jina","url":l})
+    ang=ANGLES[len(json.load(open("data.json")))%len(ANGLES)]
+    t,l=gnews(ang)
+    if t: allnews["gnews-angle"]=t[:6]
+    save_sources(sources)
+    return allnews
+
 def main():
     d=json.load(open("data.json")); prev=d[-1]
     sources=load_sources()
@@ -94,7 +119,10 @@ def main():
       "Candidates: Sugiono (Gerindra sec-gen, Prabowo protégé) vs Andi Amran Sulaiman (agriculture minister, non-party).\n\n"
       "SOURCES this cycle (labelled; 'new:' = freshly discovered outlets; reddit/x = sentiment if present):\n"+news+"\n\n"
       "HISTORICAL prediction timeline (most recent last):\n"+hist+"\n\n"
-      "Weigh credible news as primary, social as sentiment. Produce UPDATED probability, FINAL flag, "
+      "Weigh credible news as primary, social as sentiment. Score via the Consensus-Deference Game (CDG): "
+      "P(c)=softmax(b1*faction_support + b2*patron_pref + b3*deference + b4*consensus); winner = Nash-bargaining "
+      "consensus member; deference is a signalling move. CDG model prior = "+str(model.split(0.8,0.2,0.6,0.8,0.7,0.1))+".\n"
+      "Produce UPDATED probability, FINAL flag, "
       "AND suggest up to 2 NEW source URLs (RSS or article page) not already listed.\n"
       "Reply with ONLY JSON, no markdown:\n"
       '{"sug":<int>,"amr":<int>,"final":<bool>,"winner":"Sugiono"|"Amran"|null,'
