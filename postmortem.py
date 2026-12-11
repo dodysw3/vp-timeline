@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Post-mortem mode: after the FINAL decision, collect news and ask the LLM why the
 live prediction was wrong. Appends 'post-mortem' entries (lessons as drivers) + pushes."""
-import json, re, subprocess, datetime, zoneinfo, sys
+import json, re, subprocess, datetime, zoneinfo, sys, base64
 import score_update as su
 
 def main():
@@ -11,6 +11,8 @@ def main():
     hist="\n".join(f"- {e['t']} | Sug {e['sug']}% / Amr {e['amr']}% | {e.get('label','')}" for e in d[-10:])
     prior=[e for e in d if str(e.get('label','')).startswith('post-mortem')]
     prior_txt="\n".join(f"- {e['t']}: {'; '.join(e.get('drivers') or [])} | {e.get('reasoning','')}" for e in prior) or "(none yet)"
+    try: wm=json.load(open("worldmodel.json"))
+    except Exception: wm={"summary":"","world_model":"","lessons":[]}
     prompt=(
       "POST-MORTEM. Our live model predicted Sugiono as favourite (peaked ~85-89%) but the MPR "
       "elected Andi Amran Sulaiman by musyawarah mufakat at ~15:00 WIB 11 Dec 2026 (Sugiono deferred "
@@ -23,8 +25,9 @@ def main():
       "did that the seat-arithmetic missed, and what we failed to see.\n"
       "Reply with ONLY JSON, no markdown:\n"
       '{"accountability":"<2-3 sentences owning the error>","lessons":["<cumulative bullet>",...],'
-      '"new_insight":"<what this cycle adds>"}\n'
-      "lessons = the full cumulative bullet list of causes of the error."
+      '"new_insight":"<what this cycle adds>",'
+      '"world_model":"<updated single-paragraph model of how Indonesia decides a VP vacancy>"}\n'
+      "lessons = the full cumulative bullet list of causes of the error. world_model refines the current model."
     )
     r=subprocess.run(["pi","-p","--no-tools","--no-session","--mode","text",prompt],capture_output=True,text=True,timeout=180)
     m=re.search(r"\{.*\}",r.stdout,re.S)
@@ -38,6 +41,10 @@ def main():
     ts=datetime.datetime.now(zoneinfo.ZoneInfo("Asia/Jakarta")).isoformat(timespec="seconds")
     d.append({"t":ts,"sug":sug,"amr":amr,"label":f"post-mortem #{len(d)}","drivers":lessons,"reasoning":reason})
     json.dump(d,open("data.json","w"),ensure_ascii=False,indent=2)
+    wm["updated"]=ts; wm["lessons"]=lessons; wm["world_model"]=j.get("world_model") or wm.get("world_model","")
+    json.dump(wm,open("worldmodel.json","w"),ensure_ascii=False,indent=2)
+    ws=subprocess.run(["gh","api","repos/dodysw3/vp-timeline/contents/worldmodel.json","--jq",".sha"],capture_output=True,text=True).stdout.strip()
+    if ws: subprocess.run(["gh","api","-X","PUT","repos/dodysw3/vp-timeline/contents/worldmodel.json","-f",f"message=world-model {ts}","-f",f"content={base64.b64encode(open('worldmodel.json','rb').read()).decode()}","-f",f"sha={ws}"],capture_output=True,text=True)
     sha=subprocess.run(["gh","api","repos/dodysw3/vp-timeline/contents/data.json","--jq",".sha"],capture_output=True,text=True).stdout.strip()
     import base64; b64=base64.b64encode(open("data.json","rb").read()).decode()
     subprocess.run(["gh","api","-X","PUT","repos/dodysw3/vp-timeline/contents/data.json","-f",f"message=post-mortem {ts}","-f",f"content={b64}","-f",f"sha={sha}"],capture_output=True,text=True)
