@@ -54,5 +54,12 @@
     "amr": 15,
     "label": "LLM multi-source score #7",
     "reasoning": "No source yet announces a result: gnews items remain procedural (Prabowo 'seeks coalition consensus', MPR speaker on 'harmony', former leaders invited, 'Amran, Sugiono arrive at MPR for Friday VP vote plenary'), and antara/abc/tempo/straits carry no verdict, so the final flag stays off. The one genuinely new signal is Kompas' 'PAN Shifts Support to Amran Sulaiman... Following Prabowo's Direction', which cuts against the Gerindra-anchored arithmetic and trims Sugiono from ~89 to 85; Gerindra's push for consensus and PKS' voting forecast are mechanism noise, not candidate movement. Seat math still favours Sugiono (Gerindra+PKB+NasDem base plus possible PDIP/Demokrat), and the 'spare tyre' framing keeps the office subordinate to Prabowo, which suits his protégé."
+  },
+  {
+    "t": "2026-12-11T12:57:48+07:00",
+    "sug": 84,
+    "amr": 16,
+    "label": "LLM multi-source score #8",
+    "reasoning": "No source announces a result yet: gnews-main/sug/amran/vote are still procedural ('seeks coalition consensus', speaker on 'harmony', former leaders invited, 'Amran, Sugiono arrive at MPR for Friday VP vote plenary'), and antara/abc/tempo/straits carry only unrelated or non-committal items. Two moves trim Sugiono slightly from 85: Kompas' 'PAN Shifts Support to Amran Sulaiman as Vice President, Following Prabowo's Direction' plus Gerindra's consensus-first posture and Prabowo's active coalition-wooing imply a genuine compromise lane, while PKS' 'consensus hard to achieve' keeps a live vote scenario. Sugiono stays ahead on the Asia News Network front-runner framing, Gerindra/NasDem/PKB/PKS seat arithmetic past 367, and the 'spare tyre' critique that favours a Prabowo-continuity pick."
   }
 ]
