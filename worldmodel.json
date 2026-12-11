@@ -13,5 +13,17 @@
     "Choice set closed at nomination: Gibran's resignation gave Prabowo a fixed 14-day window and he nominated exactly two — a cabinet minister and a diplomat; from that moment it was a within-pair question about the president's risk preference and every external popularity measure was measuring the wrong space.",
     "The vacancy's cause was never modelled: the seat emptied on a credential/diploma challenge (MK dismissing the case, then MPR tightening riwayat pendidikan verification), so the fill was selected for unimpeachable, non-contestable credentials and loyalty — the gate that vacated the seat predicted the criterion for filling it, and that criterion points at the minister, not the internationally exposed diplomat.",
     "Security backdrop unpriced: the election ran while authorities probed an alleged plot, a stability premium weighting trust-by-the-principal above independent credibility — another within-pair tilt toward Amran that never entered the state space."
-  ]
+  ],
+  "id": {
+    "summary": "Vacansi Wakil Indonesia diputuskan MPR melalui musyawarah mufakat, bukan pemungutan suara. Model 'pemungutan suara' berbasis kursi adalah kerangka yang salah: pemenang adalah yang disepakati kandidat dan fraksi dalam sidang gabungan tertutup, dan kandidat berpartai bisa mengalah kepada eksekutur non-partai demi stabilitas.",
+    "world_model": "Rantai keputusan: (1) patron (Presiden) menominasikan daftar 2 nama dari kabinetnya; (2) fraksi MPR + DPD bernegosiasi dalam sidang gabungan tertutup; (3) kedua kandidat berunding dan salah satu bisa mengalah ('mempersilakan'); (4) paripurna mengesahkan bulat oleh mufakat. Probabilitas harus menimbang 'siapa yang akan mengalah' dan 'kesepakatan fraksi', bukan jumlah kursi. Bila kedua nominasi adalah loyalis, eksekutur non-partai bisa menang bila yang berpartai mengalah.",
+    "lessons": [
+      "Model mekanismenya, bukan surat suaranya: mufakat, bukan voting; aritmetika kursi adalah prior yang salah.",
+      "Waspadai sinyal mengalah ('mempersilakan') — itu titik keputusan sesungguhnya, bukan voting paripurna.",
+      "Framing media prosedural ('konsensus vs voting') tidak prediktif; hasil ditetapkan di sidang gabungan tertutup.",
+      "Skor datar saat sumber prosedural menyembunyikan perubahan rezim; re-anchor saat mekanisme berbalik.",
+      "Loyalitas + stabilitas mengalahkan senioritas: anak didik Gerindra mengalah kepada eksekutur non-partai.",
+      "Pengesahan itu bulat; satu-satunya persaingan adalah konsensus sebelumnya, jadi lacak pernyataan fraksi, bukan jumlah suara."
+    ]
+  }
 }
