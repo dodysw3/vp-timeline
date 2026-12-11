@@ -75,5 +75,12 @@
     "amr": 16,
     "label": "LLM multi-source score #10",
     "reasoning": "gnews-angle is the only genuinely new signal: the Gerindra MPR faction formally declared full support for Sugiono and the session opened with 715 of ~1000 members present, which favours the Gerindra-anchored coalition bloc and lifts Sug back toward the mid-80s from the 79 reading at 13:08. No source announces a result — items remain procedural (consensus-vs-voting disputes from Gerindra/PKS/PDI-P/Perludem, tightened candidate verification, 'front runner' framing with Prabowo officially neutral) — so the plenary is still open and this is not final. Amran retains residual upside from his economic-vision MPR speech and the 'spare tyre'/anti-second-power-centre sentiment in ABC and Jakarta Post coverage, but nothing yet indicates a vote split."
+  },
+  {
+    "t": "2026-12-11T13:29:19+07:00",
+    "sug": 85,
+    "amr": 15,
+    "label": "LLM multi-source score #11",
+    "reasoning": "gnews-angle is entirely background/context (diploma scandal, Prabowo nominating two candidates, the '7-step' MPR explainer) with no result announcement, so it adds no decisive movement. Antara's homepage still shows the plenary live and undecided — 'Sidang Paripurna MPR diskor dan dimulai lagi pukul 14.00 WIB' plus Muzani's 'musyawarah penuh kekeluargaan' framing — which keeps the Gerindra-anchored consensus route (and thus Sugiono) marginally ahead, nudging the score back from 84/16 to 85/15. With the vote still unresolved and no outlet declaring a winner, the result flag stays false."
   }
 ]
