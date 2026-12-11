@@ -117,5 +117,12 @@
     "amr": 16,
     "label": "LLM multi-source score #16",
     "reasoning": "No source announces a result yet; Antara's live English feed still shows both candidates' plenary speeches minutes old, and gnews-angle remains procedural (715 of ~1000 members present, three scenarios). The one genuinely new signal is ANTARA's 'Golkar nyatakan dukungan untuk Andi Amran Sulaiman', plus Puan's musyawarah-then-vote rule and PKS's prediction of a contested ballot — both raise Amran's floor and the variance of the mechanism. Gerindra's consensus preference and Sugiono's front-runner framing keep him clear favourite, so the score drifts only slightly from 86/14 to 84/16."
+  },
+  {
+    "t": "2026-12-11T14:32:47+07:00",
+    "sug": 85,
+    "amr": 15,
+    "label": "LLM multi-source score #17",
+    "reasoning": "No source announces a result: gnews-main/sug/amran/angle stay procedural (Prabowo 'seeks coalition consensus', Sugiono 'front runner' but officially neutral, Amran's economic-vision and agricultural-transformation speeches), and gnews-vote still shows the mechanism unresolved (Gerindra favouring consensus, PKS predicting a vote). Antara's live English feed is the only fresh signal and merely confirms both candidates' plenary pitches minutes old, so the score holds at the prior 85/15 level; Gerindra's bloc plus Prabowo's implicit endorsement keeps Sugiono clear favourite, with residual Amran upside if consensus fails and a ballot forces cross-bloc bargaining. Final flag stays off until an outlet reports the declared winner."
   }
 ]
